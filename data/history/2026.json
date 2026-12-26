@@ -2,6 +2,26 @@
   "jahr": 2026,
   "events": [
     {
+      "date": "2026-01-06",
+      "kreis_ars": "12071",
+      "kreis_name": "Spree-Neiße",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "Gefl�gelpest in Spree-Nei�e: Aufhebung der Tierseuchenallgemeinverf�gung ab 06. Januar 2026",
+      "source_url": "https://www.lkspn.de/aktuelles/aktuelles-landkreis-spree-neisse/pressemitteilungen/53915-geflugelpest-in-spree-neisse-aufhebung-der-tierseuchenallgemeinverfugung-ab-06-januar-2026.html",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-01-08",
+      "kreis_ars": "16077",
+      "kreis_name": "Altenburger Land",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "Aufhebung der Allgemeinverfügung zur Aufstallung zum Schutz gegen die Geflügelpest",
+      "source_url": "https://www.altenburgerland.de/de/oeffentliche-bekanntmachungen/allgemeinverfuegungen",
+      "pdf_url": "/media/full/32917/Allgemeinverfuegung-ueber-den-Vollzug-besonderer-Massnahmen-zur-Verhinderung-eine-Verbreitung-der-Windpocken-nach-28-Abs-1-Satz-1-34-Abs-1-Satz-1-und-2-IfSG-DRK-Kindergarten-Holzhaus-und-Staatl-Grundschule-Nobitz.pdf"
+    },
+    {
       "date": "2026-01-15",
       "kreis_ars": "01056",
       "kreis_name": "Pinneberg",
@@ -10,6 +30,36 @@
       "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 26/1 zur Teilaufhebung der tierseuchenrechtlichen Allgemeinverfügung Nr. 25/1",
       "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+26-1.html",
       "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-1.pdf"
+    },
+    {
+      "date": "2026-01-30",
+      "kreis_ars": "16077",
+      "kreis_name": "Altenburger Land",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung zum Schutz gegen die Geflügelpest bei Geflügel und gehaltenen Vögeln",
+      "source_url": "https://www.altenburgerland.de/de/oeffentliche-bekanntmachungen/allgemeinverfuegungen",
+      "pdf_url": "/media/full/32917/Allgemeinverfuegung-ueber-den-Vollzug-besonderer-Massnahmen-zur-Verhinderung-eine-Verbreitung-der-Windpocken-nach-28-Abs-1-Satz-1-34-Abs-1-Satz-1-und-2-IfSG-DRK-Kindergarten-Holzhaus-und-Staatl-Grundschule-Nobitz.pdf"
+    },
+    {
+      "date": "2026-03-04",
+      "kreis_ars": "16077",
+      "kreis_name": "Altenburger Land",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung zum Schutz gegen die Geflügelpest bei Geflügel und gehaltenen Vögeln ‒ Änderung und Aufhebung",
+      "source_url": "https://www.altenburgerland.de/de/oeffentliche-bekanntmachungen/allgemeinverfuegungen",
+      "pdf_url": "/media/full/32917/Allgemeinverfuegung-ueber-den-Vollzug-besonderer-Massnahmen-zur-Verhinderung-eine-Verbreitung-der-Windpocken-nach-28-Abs-1-Satz-1-34-Abs-1-Satz-1-und-2-IfSG-DRK-Kindergarten-Holzhaus-und-Staatl-Grundschule-Nobitz.pdf"
+    },
+    {
+      "date": "2026-03-13",
+      "kreis_ars": "03352",
+      "kreis_name": "Cuxhaven",
+      "av_number": "01/2026",
+      "effect": "lifted",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 01/2026 CUX zur Aufhebung der Anordnung der Aufstallung von Geflügel zum Schutz gegen die Aviäre Influenza (Geflügelpest) »",
+      "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-01-2026-CUX-zur-Aufhebung-der-Anordnung-der-Aufstallung-von-Gefl%C3%BCgel-zum-Schutz-gegen-die-Avi%C3%A4re-Influenza-Gefl%C3%BCgelpest-.php?object=tx,2736.6&ModID=7&FID=3189.7501.1&NavID=3189.71",
+      "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479"
     },
     {
       "date": "2026-03-17",
@@ -22,12 +72,22 @@
       "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-2.pdf"
     },
     {
+      "date": "2026-03-24",
+      "kreis_ars": "16077",
+      "kreis_name": "Altenburger Land",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Notbekanntgabe: Bekämpfung der Geflügelpest ‒ Anordnung von Maßnahmen zum Schutz vor Geflügelpest",
+      "source_url": "https://www.altenburgerland.de/de/oeffentliche-bekanntmachungen/allgemeinverfuegungen",
+      "pdf_url": "/media/full/32917/Allgemeinverfuegung-ueber-den-Vollzug-besonderer-Massnahmen-zur-Verhinderung-eine-Verbreitung-der-Windpocken-nach-28-Abs-1-Satz-1-34-Abs-1-Satz-1-und-2-IfSG-DRK-Kindergarten-Holzhaus-und-Staatl-Grundschule-Nobitz.pdf"
+    },
+    {
       "date": "2026-03-31",
       "kreis_ars": "01056",
       "kreis_name": "Pinneberg",
       "av_number": "26/3",
       "effect": "lifted",
-      "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 26/3 zur Aufhebung der Tierseuchenrechtlichen Allgemeinverfügung Nr. 26/2",
+      "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 26/3 zur Aufhebung der tierseuchenrechtlichen Allgemeinverfügung Nr. 26/2",
       "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+26-3.html",
       "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-3.pdf"
     },
@@ -40,6 +100,276 @@
       "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 26/4",
       "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+26-4.html",
       "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-4.pdf"
+    },
+    {
+      "date": "2026-11-20",
+      "kreis_ars": "03352",
+      "kreis_name": "Cuxhaven",
+      "av_number": "02/2026",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 02/2026 CUX zur Festlegung einer überwachungszone sowie weiterer Seuchenbekämpfungsmaßnahmen zum Schutz gegen die Aviäre Influenza (Geflügelpest) »",
+      "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-02-2026-CUX-zur-Festlegung-einer-%C3%9Cberwachungszone-sowie-weiterer-Seuchenbek%C3%A4mpfungsma%C3%9Fnahmen-zum-Schutz-gegen-die-Avi%C3%A4re-Influenza-Gefl%C3%BCgelpest-.php?object=tx,2736.6&ModID=7&FID=3189.8031.1&NavID=3189.71",
+      "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479"
+    },
+    {
+      "date": "2026-11-26",
+      "kreis_ars": "03352",
+      "kreis_name": "Cuxhaven",
+      "av_number": "03/2026",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 03/2026 CUX zur Festlegung einer Schutzzone sowie einer überwachungszone und weiterer Seuchenbekämpfungsmaßnahmen zum Schutz gegen die Aviäre Influenza (Geflügelpest) »",
+      "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-03-2026-CUX-zur-Festlegung-einer-Schutzzone-sowie-einer-%C3%9Cberwachungszone-und-weiterer-Seuchenbek%C3%A4mpfungsma%C3%9Fnahmen-zum-Schutz-gegen-die-Avi%C3%A4re-Influenza-Gefl%C3%BCgelpest-.php?object=tx,2736.6&ModID=7&FID=3189.8040.1&NavID=3189.71",
+      "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479"
+    },
+    {
+      "date": "2026-11-27",
+      "kreis_ars": "03352",
+      "kreis_name": "Cuxhaven",
+      "av_number": "04/2026",
+      "effect": "active",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 04/2026 CUX zur Anordnung der Aufstallung von gehaltenem Geflügel ab 50 Stück zum Schutz gegen die Aviäre Influenza (Geflügelpest) »",
+      "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-04-2026-CUX-zur-Anordnung-der-Aufstallung-von-gehaltenem-Gefl%C3%BCgel-ab-50-St%C3%BCck-zum-Schutz-gegen-die-Avi%C3%A4re-Influenza-Gefl%C3%BCgelpest-.php?object=tx,2736.6&ModID=7&FID=3189.8044.1&NavID=3189.71",
+      "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479"
+    },
+    {
+      "date": "2026-12-11",
+      "kreis_ars": "01058",
+      "kreis_name": "Rendsburg-Eckernförde",
+      "av_number": "",
+      "effect": "active",
+      "title": "Aufstallungspflicht für Haltungen mit über 49 Tieren im Kreis Rendsburg-Eckernförde",
+      "source_url": "https://www.kreis-rendsburg-eckernfoerde.de/fileadmin/download/Politik_und_Verwaltung/Oeffentliche_Bekanntmachungen/Amtliche_Bekanntmachungen/2026/Dezember/Allgemeinverfuegung_AI_12_26.pdf",
+      "pdf_url": "https://www.kreis-rendsburg-eckernfoerde.de/fileadmin/download/Politik_und_Verwaltung/Oeffentliche_Bekanntmachungen/Amtliche_Bekanntmachungen/2026/Dezember/Allgemeinverfuegung_AI_12_26.pdf"
+    },
+    {
+      "date": "2026-12-17",
+      "kreis_ars": "03257",
+      "kreis_name": "Schaumburg",
+      "av_number": "3/2026",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 3/2026 zum Schutz gegen die Geflügelpest bei Nutzgeflügel",
+      "source_url": "https://www.schaumburg.de/Aktuelles/Meldungen/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-3-2026-zum-Schutz-gegen-die-Gefl%C3%BCgelpest-bei-Nutzgefl%C3%BCgel.php?object=&ModID=7&FID=3020.34454.1&NavID=3020.72",
+      "pdf_url": "/media/custom/3020_5298_1.PDF?1797515381"
+    },
+    {
+      "date": "2026-12-17",
+      "kreis_ars": "01062",
+      "kreis_name": "Stormarn",
+      "av_number": "3/2026",
+      "effect": "lifted",
+      "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 3/2026",
+      "source_url": "https://www.kreis-stormarn.de/files/aktuelles/bekanntmachungen/2026/ORIGINALAllgemeinverfügung32026AufhebungRestriktionszone-17.12.2026-Allgemeinverfügung-Nei.pdf",
+      "pdf_url": "https://www.kreis-stormarn.de/files/aktuelles/bekanntmachungen/2026/ORIGINALAllgemeinverfügung32026AufhebungRestriktionszone-17.12.2026-Allgemeinverfügung-Nei.pdf"
+    },
+    {
+      "date": "2026-12-18",
+      "kreis_ars": "03460",
+      "kreis_name": "Vechta",
+      "av_number": "",
+      "effect": "active",
+      "title": "Landkreis Vechta ordnet Aufstallung von Geflügel an",
+      "source_url": "https://www.landkreis-vechta.de/aktuelles/landkreis-vechta-ordnet-aufstallung-von-gefluegel-an?listPid=963&cHash=3becaed5a27a969722895c1cbfa0e427",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-18",
+      "kreis_ars": "03359",
+      "kreis_name": "Stade",
+      "av_number": "39-2026-05",
+      "effect": "lifted",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 39-2026-05 | Landkreis Stade",
+      "source_url": "https://www.landkreis-stade.de/portal/bekanntmachungen/tierseuchenbehoerdliche-allgemeinverfuegung-nr-39-2026-05-901009274-20350.html?rubrik=901000034",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-18",
+      "kreis_ars": "03352",
+      "kreis_name": "Cuxhaven",
+      "av_number": "05/2026",
+      "effect": "lifted",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 05/2026 CUX zur Aufhebung angeordneter Maßnahmen für die Schutzzone sowie die überleitung der Schutzzone in die überwachungszone zum Schutz gegen die Aviäre Influenza (Geflügelpest) »",
+      "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-05-2026-CUX-zur-Aufhebung-angeordneter-Ma%C3%9Fnahmen-f%C3%BCr-die-Schutzzone-sowie-die-%C3%9Cberleitung-der-Schutzzone-in-die-%C3%9Cberwachungszone-zum-Schutz-gegen-die-Avi%C3%A4re-Influenza-Gefl%C3%BCgelpest-.php?object=tx,2736.6&ModID=7&FID=3189.8093.1&NavID=3189.71",
+      "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479"
+    },
+    {
+      "date": "2026-12-20",
+      "kreis_ars": "03462",
+      "kreis_name": "Wittmund",
+      "av_number": "12/2026",
+      "effect": "lifted",
+      "title": "Geflügelinfluenza im Landkreis Aurich - Aufgehoben",
+      "source_url": "https://www.jade-weser.de/portal/seiten/gefluegelinfluenza-im-landkreis-aurich-aufgehoben-901002005-20800.html",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-21",
+      "kreis_ars": "03459",
+      "kreis_name": "Osnabrück (Landkreis)",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Geflügelpest in Stemwede: Überwachungszone reicht in den Landkreis Osnabrück hinein",
+      "source_url": "https://www.landkreis-osnabrueck.de/presse/pressestelle/pressemeldungen/66078-gefluegelpest-stemwede-ueberwachungszone-reicht-den",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-21",
+      "kreis_ars": "03457",
+      "kreis_name": "Leer",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest: Landkreis Leer ordnet Aufstallung an",
+      "source_url": "https://www.landkreis-leer.de/Aktuelles/Presse-Medien/Meldungen/Gefl%C3%BCgelpest-Landkreis-Leer-ordnet-Aufstallung-an.php?object=tx,3399.5.1&amp;ModID=7&amp;FID=3399.31747.1&amp;NavID=3399.12&amp;kat=3399.170&amp;call=suche&amp;startkat=3399.170",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-21",
+      "kreis_ars": "03352",
+      "kreis_name": "Cuxhaven",
+      "av_number": "06/2026",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 06/2026 CUX zur Aufhebung der Tierseuchenbehördlichen Allgemeinverfügung Nr. 02/2026 CUX »",
+      "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-06-2026-CUX-zur-Aufhebung-der-Tierseuchenbeh%C3%B6rdlichen-Allgemeinverf%C3%BCgung-Nr-02-2026-CUX.php?object=tx,2736.6&amp;ModID=7&amp;FID=3189.8096.1&amp;NavID=3189.71",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-21",
+      "kreis_ars": "01061",
+      "kreis_name": "Steinburg",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Nr. 135/2026 vom 21.12.2026",
+      "source_url": "https://www.steinburg.de/fileadmin/download/buerger-service/bekanntmachungen-stellenangebote/amtliche-bekanntmachungen/135_2026.pdf",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-21",
+      "kreis_ars": "01061",
+      "kreis_name": "Steinburg",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Nr. 134/2026 vom 21.12.2026",
+      "source_url": "https://www.steinburg.de/fileadmin/download/buerger-service/bekanntmachungen-stellenangebote/amtliche-bekanntmachungen/134_2026.pdf",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-21",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "34/2026",
+      "effect": "partial",
+      "title": "Amtsblatt Nr. 134/2026 vom 21.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1929",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27t24jpmrxwg8lnmvxh37zpg26tsnzygyydsnbz/amtsblatt_134_2026-12-21.pdf"
+    },
+    {
+      "date": "2026-12-21",
+      "kreis_ars": "03457",
+      "kreis_name": "Leer",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest: Landkreis Leer ordnet Aufstallung an",
+      "source_url": "https://www.landkreis-leer.de/Aktuelles/Presse-Medien/Meldungen/Gefl%C3%BCgelpest-Landkreis-Leer-ordnet-Aufstallung-an.php?object=tx,3399.5.1&ModID=7&FID=3399.31747.1&NavID=3399.12&kat=3399.170&call=suche&startkat=3399.170",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-21",
+      "kreis_ars": "03352",
+      "kreis_name": "Cuxhaven",
+      "av_number": "06/2026",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 06/2026 CUX zur Aufhebung der Tierseuchenbehördlichen Allgemeinverfügung Nr. 02/2026 CUX »",
+      "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-06-2026-CUX-zur-Aufhebung-der-Tierseuchenbeh%C3%B6rdlichen-Allgemeinverf%C3%BCgung-Nr-02-2026-CUX.php?object=tx,2736.6&ModID=7&FID=3189.8096.1&NavID=3189.71",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-22",
+      "kreis_ars": "14625",
+      "kreis_name": "Bautzen",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Geflügelpest: Tierseuchenbehördliche Allgemeinverfügung zum Schutz gegen die Geflügelpest vom 22.12. 2026 pdf | 0,43 MB",
+      "source_url": "https://www.landkreis-bautzen.de/download/Lebensmittelueberwachungsamt/261222_Allgemeinverfuegung_Gefluegelpest.pdf",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-22",
+      "kreis_ars": "14625",
+      "kreis_name": "Bautzen",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Geflügelpest: Tierseuchenbehördliche Allgemeinverfügung zum Schutz gegen die Geflügelpest vom 22.12. 2026 pdf | 0,43 MB",
+      "source_url": "https://www.landkreis-bautzen.de/download/Lebensmittelueberwachungsamt/261222_Allgemeinverfuegung_Gefluegelpest.pdf",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-23",
+      "kreis_ars": "14626",
+      "kreis_name": "Görlitz",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Vollzug der VO (EG) Nr. 2016/429 zu Tierseuchen i.V.m. VO (EG) Nr. 2020/687 zur Ergänzung der Verordnung (EU) 2016/429 hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen",
+      "source_url": "http://www.kreis-goerlitz.de/Amtliches/Amtliche-Bekanntmachungen.htm/Bekanntmachungen/Vollzug-der-VO-EG-Nr-2016-429-zu-Tierseuchen-i-V-m-VO-EG-Nr-2020-687-zur-Ergaenzung-der-Verordnung-EU-2016-429-hinsichtlich-Vorschriften-fuer-die-Praevention-und-Bekaempfung-bestimmter-gelisteter-Seuchen.html?",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-23",
+      "kreis_ars": "14625",
+      "kreis_name": "Bautzen",
+      "av_number": "10/2026",
+      "effect": "active",
+      "title": "Geflügelpest: Landkreis Bautzen erlässt Allgemeinverfügung",
+      "source_url": "https://www.landkreis-bautzen.de/gefluegelpest-landkreis-bautzen-erlaesst-allgemeinverfuegung-53342.php",
+      "pdf_url": "/download/Lebensmittelueberwachungsamt/261222_Allgemeinverfuegung_Gefluegelpest.pdf"
+    },
+    {
+      "date": "2026-12-23",
+      "kreis_ars": "13075",
+      "kreis_name": "Vorpommern-Greifswald",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung zur Bekämpfung der Hochpathogenen Aviären Influenza (HPAI, Geflügelpest) bei Hausgeflügel- Festlegung einer Schutz- u. Überwachungszone_vom 23.12.2026_veröffentlicht am 23.12.2026",
+      "source_url": "https://www.kreis-vg.de/media/custom/3079_11775_1.PDF?1798032181",
+      "pdf_url": "https://www.kreis-vg.de/media/custom/3079_11775_1.PDF?1798032181"
+    },
+    {
+      "date": "2026-12-23",
+      "kreis_ars": "06635",
+      "kreis_name": "Waldeck-Frankenberg",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Zur Allgemeinverfügung",
+      "source_url": "https://www.landkreis-waldeck-frankenberg.de/informieren-beantragen/verwaltung-verstehen/fachdienste/oeffentlichkeitsarbeit-kultur-paten-und-partnerschaften/presse/pressearchiv/2026/dezember/landkreis-erlaesst-allgemeinverfuegung-zu-aufstallpflicht-biosicherheit-und-veranstaltungen/allgemeinverfuegung-vogelgrippe.pdf?cid=pjm",
+      "pdf_url": "https://www.landkreis-waldeck-frankenberg.de/informieren-beantragen/verwaltung-verstehen/fachdienste/oeffentlichkeitsarbeit-kultur-paten-und-partnerschaften/presse/pressearchiv/2026/dezember/landkreis-erlaesst-allgemeinverfuegung-zu-aufstallpflicht-biosicherheit-und-veranstaltungen/allgemeinverfuegung-vogelgrippe.pdf?cid=pjm"
+    },
+    {
+      "date": "2026-12-24",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "35/2026",
+      "effect": "partial",
+      "title": "Amtsblatt Nr. 137/2026 vom 24.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1935",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tgnjpmrxwg8lnmvxh37zpg26ts4brg37t4nzr/amtsblatt_137_2026-12-24.pdf"
+    },
+    {
+      "date": "2026-12-25",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "36/2026",
+      "effect": "partial",
+      "title": "Amtsblatt Nr. 138/2026 vom 25.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1936",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tgnrpmrxwg8lnmvxh37zpg26ts4bsg3zt1njA/amtsblatt_138_2026-12-25.pdf"
+    },
+    {
+      "date": "2026-12-26",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "37/2026",
+      "effect": "partial",
+      "title": "Amtsblatt Nr. 139/2026 vom 26.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1937",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tgnzpmrxwg8lnmvxh37zpg26ts4btg1zdmnbz/2026-12-26-37-26-amtsblatt.pdf"
     }
   ]
 }
