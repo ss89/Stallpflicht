@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:22:26.230Z",
-  "last_run_status": "ok",
+  "generated_at": "2026-12-26T19:35:31.725+01:00",
+  "last_run_status": "error",
   "kreise": {
     "10041": {
       "name": "Regionalverband Saarbrücken",
@@ -155,7 +155,7 @@
     "13072": {
       "name": "Rostock (Landkreis)",
       "bundesland": "mv",
-      "state": "unknown",
+      "state": "active",
       "source_portal_url": "https://www.landkreis-rostock.de"
     },
     "13073": {
@@ -221,8 +221,14 @@
     "14625": {
       "name": "Bautzen",
       "bundesland": "sn",
-      "state": "unknown",
-      "source_portal_url": "https://www.landkreis-bautzen.de"
+      "state": "active",
+      "source_portal_url": "https://www.landkreis-bautzen.de",
+      "av_number": "10/2026",
+      "state_since": "2026-12-23",
+      "effective_from": "2026-12-22",
+      "scope_note": "Ausbruchsgeschehen in Gemeinde Malschwitz. Schutzzone (3 km): Teile der Gemeinden Malschwitz und Großdubrau. Überwachungszone (10 km): Teile der Gemeinden Malschwitz, Großdubrau, Radibor, Bautzen, Kubschütz, Weißenberg, Hochkirch (soweit nicht Schutzzone). In diesen Zonen gelten u. a. Aufstallungspflicht, Anzeigepflicht, Verbringungsverbot, Eigenüberwachung, Hygiene-/Desinfektionsmaßnahmen und Vorgaben zur Tierkörperbeseitigung. Genaue Lage: Karte in der Allgemeinverfügung.",
+      "source_url": "https://www.landkreis-bautzen.de/gefluegelpest-landkreis-bautzen-erlaesst-allgemeinverfuegung-53342.php",
+      "pdf_url": "/download/Lebensmittelueberwachungsamt/261222_Allgemeinverfuegung_Gefluegelpest.pdf"
     },
     "14626": {
       "name": "Görlitz",
@@ -317,7 +323,7 @@
     "15087": {
       "name": "Mansfeld-Südharz",
       "bundesland": "st",
-      "state": "unknown",
+      "state": "active",
       "source_portal_url": "https://www.mansfeldsuedharz.de"
     },
     "15088": {
@@ -384,7 +390,7 @@
     "16062": {
       "name": "Nordhausen",
       "bundesland": "th",
-      "state": "unknown",
+      "state": "active",
       "source_portal_url": "https://landkreis-nordhausen.de"
     },
     "16063": {
@@ -432,7 +438,7 @@
     "16070": {
       "name": "Ilm-Kreis",
       "bundesland": "th",
-      "state": "unknown",
+      "state": "active",
       "source_portal_url": "https://www.ilm-kreis.de"
     },
     "16071": {
@@ -468,8 +474,12 @@
     "16076": {
       "name": "Greiz",
       "bundesland": "th",
-      "state": "unknown",
-      "source_portal_url": "https://www.landkreis-greiz.de"
+      "state": "active",
+      "source_portal_url": "https://www.landkreis-greiz.de",
+      "state_since": "2025-11-12",
+      "effective_from": "2025-11-12",
+      "scope_note": "Allgemeinverfügung des Landkreises Greiz zur Aufstallung (STALLPFLICHT) für gehaltenes Geflügel, beschränkt auf die im Kreis ornithologisch ausgewiesenen Risikogebiete (z. B. Vogelschutz-/Rastgebiete). Detailseite ohne extrahierten Text; Fundstelle, Az./Nummer, genaue Gebietsabgrenzung und Inkrafttretensdatum nicht verifizierbar.",
+      "source_url": "https://www.landkreis-greiz.de/fileadmin/%C3%96ffentliche_Bekanntgaben/Allgemeinverfuegung_Aufstallung_Risikogebiete.pdf"
     },
     "16077": {
       "name": "Altenburger Land",
@@ -831,7 +841,7 @@
     "09263": {
       "name": "Straubing",
       "bundesland": "by",
-      "state": "unknown"
+      "state": "active"
     },
     "09271": {
       "name": "Deggendorf",
@@ -1353,7 +1363,7 @@
     "02000": {
       "name": "Hamburg",
       "bundesland": "hh",
-      "state": "unknown"
+      "state": "active"
     },
     "03101": {
       "name": "Braunschweig (Stadt)",
@@ -1448,7 +1458,11 @@
     "03352": {
       "name": "Cuxhaven",
       "bundesland": "ni",
-      "state": "unknown"
+      "state": "inactive",
+      "av_number": "05/2026",
+      "state_since": "2026-12-18",
+      "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-05-2026-CUX-zur-Aufhebung-angeordneter-Ma%C3%9Fnahmen-f%C3%BCr-die-Schutzzone-sowie-die-%C3%9Cberleitung-der-Schutzzone-in-die-%C3%9Cberwachungszone-zum-Schutz-gegen-die-Avi%C3%A4re-Influenza-Gefl%C3%BCgelpest-.php?object=tx,2736.6&ModID=7&FID=3189.8093.1&NavID=3189.71",
+      "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479"
     },
     "03353": {
       "name": "Harburg",
@@ -1535,7 +1549,8 @@
     "03453": {
       "name": "Cloppenburg",
       "bundesland": "ni",
-      "state": "unknown"
+      "state": "unknown",
+      "partial": true
     },
     "03454": {
       "name": "Emsland",
@@ -1556,7 +1571,11 @@
     "03457": {
       "name": "Leer",
       "bundesland": "ni",
-      "state": "unknown"
+      "state": "active",
+      "state_since": "2026-12-21",
+      "effective_from": "2026-12-21",
+      "scope_note": "Vorbeugende Aufstallung im Landkreis Leer gilt laut Meldung für Geflügelhaltungen mit mehr als 50 Tieren und ist zunächst befristet; genaue Rechtsform/AV-Nummer, Beginn und Laufzeit sind im vorliegenden Textauszug nicht angegeben. Meldung vom 21.12.2026 stellt die bereits am 20.12.2026 erfasste Aufstallungsanordnung fort/Bestätigung.",
+      "source_url": "https://www.landkreis-leer.de/Aktuelles/Presse-Medien/Meldungen/Gefl%C3%BCgelpest-Landkreis-Leer-ordnet-Aufstallung-an.php?object=tx,3399.5.1&ModID=7&FID=3399.31747.1&NavID=3399.12&kat=3399.170&call=suche&startkat=3399.170"
     },
     "03458": {
       "name": "Oldenburg (Landkreis)",
@@ -1571,12 +1590,16 @@
     "03460": {
       "name": "Vechta",
       "bundesland": "ni",
-      "state": "unknown"
+      "state": "active",
+      "state_since": "2026-12-18",
+      "effective_from": "2026-12-21",
+      "scope_note": "Allgemeinverfügung des Landkreises Vechta: Aufstallungspflicht gilt ab 21.12.2026 bis 31.01.2027 für Haltungen mit mehr als 50 Geflügelstücken (Hühner, Truthühner, Perlhühner, Rebhühner, Fasane, Laufvögel, Wachteln, Enten, Gänse); Haltung nur in geschlossenen Ställen oder in geschützten, oben dichten und seitlich abgeschlossenen Vorrichtungen; additionally verboten: Geflügelausstellungen, Geflügelmärkte und vergleichbare Veranstaltungen. Volltext abrufbar im Amtsblatt auf landkreis-vechta.de.",
+      "source_url": "https://www.landkreis-vechta.de/aktuelles/landkreis-vechta-ordnet-aufstallung-von-gefluegel-an?listPid=963&cHash=3becaed5a27a969722895c1cbfa0e427"
     },
     "03461": {
       "name": "Wesermarsch",
       "bundesland": "ni",
-      "state": "unknown",
+      "state": "active",
       "source_portal_url": "https://wesermarsch.de/"
     },
     "03462": {
@@ -1786,7 +1809,12 @@
     "05770": {
       "name": "Minden-Lübbecke",
       "bundesland": "nw",
-      "state": "unknown"
+      "state": "active",
+      "av_number": "3/2026",
+      "state_since": "2027-01-04",
+      "effective_from": "2026-12-17",
+      "scope_note": "Schutzzone (3 km) und Überwachungszone (10 km) um den Ausbruchsbetrieb in der Gemeinde Stemwede; innerhalb der Zonen Aufstallungspflicht und Verbringungsverbot, außerhalb der Zonen nur Empfehlung zur Aufstallung. Lage des eigenen Betriebs über die interaktive Karte des Kreises prüfbar.",
+      "source_url": "https://www.minden-luebbecke.de/unsere-aemter/veterinaer-und-lebensmittelueberwachungsamt/gefluegelpestausbruch-in-stemwede/"
     },
     "05774": {
       "name": "Paderborn",
@@ -1931,7 +1959,7 @@
     "07235": {
       "name": "Trier-Saarburg",
       "bundesland": "rp",
-      "state": "unknown"
+      "state": "active"
     },
     "07311": {
       "name": "Frankenthal (Pfalz)",
@@ -2084,8 +2112,7 @@
       "effective_from": "2026-11-05",
       "scope_note": "Tierseuchenrechtliche Allgemeinverfügung Nr. 26/4 des Kreises Pinneberg vom 05.11.2026: Teile der 10-km-Überwachungszone um den Ausbruchsbetrieb in der Gemeinde Hagen (Kreis Segeberg) reichen in den Kreis Pinneberg hinein; für den dortigen Bereich werden eine Überwachungszone, Stallpflicht und weitere Haltungsmaßnahmen festgelegt. Der genaue Zonenverlauf und die Details sind nur im PDF-Anhang enthalten.",
       "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+26-4.html",
-      "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-4.pdf",
-      "source_portal_url": "https://www.kreis-pinneberg.de/Gefluegelpest.html"
+      "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-4.pdf"
     },
     "01057": {
       "name": "Plön",
@@ -2095,7 +2122,12 @@
     "01058": {
       "name": "Rendsburg-Eckernförde",
       "bundesland": "sh",
-      "state": "unknown"
+      "state": "active",
+      "state_since": "2026-12-11",
+      "effective_from": "2026-12-14",
+      "scope_note": "Tierseuchenrechtliche Allgemeinverfügung des Kreises Rendsburg-Eckernförde (Landrat, Fachdienst Veterinär- und Lebensmittelaufsicht) für das gesamte Kreisgebiet: Aufstallungspflicht für alle Geflügelhaltungen über 49 Stück Geflügel (Hühner, Truthühner, Perlhühner, Enten, Gänse, Wachteln, Fasane, Rebhühner, Laufvögel) in geschlossenen Ställen, unter Schutzvorrichtung (dichte, überstehende Abdeckung mit gegen Wildvögel gesicherter Seitenbegrenzung) oder alternativ unter Netzen/Gittern mit max. 25 mm Maschenweite; zusätzlich Ausstellungsverbot für Geflügel und gehaltene Vögel. Sofortige Vollziehung angeordnet; Ausnahmen nach §13 GeflPestSchV möglich (Anträge an veterinaeramt@kreis-rd.de). Kleinhaltungen mit maximal 49 Tieren sind nicht erfasst.",
+      "source_url": "https://www.kreis-rendsburg-eckernfoerde.de/fileadmin/download/Politik_und_Verwaltung/Oeffentliche_Bekanntmachungen/Amtliche_Bekanntmachungen/2026/Dezember/Allgemeinverfuegung_AI_12_26.pdf",
+      "pdf_url": "https://www.kreis-rendsburg-eckernfoerde.de/fileadmin/download/Politik_und_Verwaltung/Oeffentliche_Bekanntmachungen/Amtliche_Bekanntmachungen/2026/Dezember/Allgemeinverfuegung_AI_12_26.pdf"
     },
     "01059": {
       "name": "Schleswig-Flensburg",
