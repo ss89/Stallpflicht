@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:35:31.725+01:00",
+  "generated_at": "2026-12-26T20:00:14.566+01:00",
   "last_run_status": "error",
   "kreise": {
     "10041": {
@@ -1458,11 +1458,7 @@
     "03352": {
       "name": "Cuxhaven",
       "bundesland": "ni",
-      "state": "inactive",
-      "av_number": "05/2026",
-      "state_since": "2026-12-18",
-      "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-05-2026-CUX-zur-Aufhebung-angeordneter-Ma%C3%9Fnahmen-f%C3%BCr-die-Schutzzone-sowie-die-%C3%9Cberleitung-der-Schutzzone-in-die-%C3%9Cberwachungszone-zum-Schutz-gegen-die-Avi%C3%A4re-Influenza-Gefl%C3%BCgelpest-.php?object=tx,2736.6&ModID=7&FID=3189.8093.1&NavID=3189.71",
-      "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479"
+      "state": "unknown"
     },
     "03353": {
       "name": "Harburg",
