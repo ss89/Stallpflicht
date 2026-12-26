@@ -1,0 +1,45 @@
+{
+  "jahr": 2025,
+  "events": [
+    {
+      "date": "2025-10-27",
+      "kreis_ars": "01056",
+      "kreis_name": "Pinneberg",
+      "av_number": "25/1",
+      "effect": "active",
+      "title": "Tierseuchenrechtlichen Allgemeinverfügung Nr. 25/1",
+      "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+25-1.html",
+      "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+25-1.pdf"
+    },
+    {
+      "date": "2025-11-19",
+      "kreis_ars": "01056",
+      "kreis_name": "Pinneberg",
+      "av_number": "25/2",
+      "effect": "active",
+      "title": "Tierseuchenrechtlichen Allgemeinverfügung Nr. 25/2",
+      "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+25-2.html",
+      "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+25-2.pdf"
+    },
+    {
+      "date": "2025-11-24",
+      "kreis_ars": "01056",
+      "kreis_name": "Pinneberg",
+      "av_number": "25/2.1",
+      "effect": "unchanged",
+      "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 25/2.1 zur Änderung der tierseuchenrechtlichen Allgemeinverfügung Nr. 25/2",
+      "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+25-2_1.html",
+      "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+25-2_1.pdf"
+    },
+    {
+      "date": "2025-12-22",
+      "kreis_ars": "01056",
+      "kreis_name": "Pinneberg",
+      "av_number": "25/3",
+      "effect": "lifted",
+      "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 25/3 zur Aufhebung der Tierseuchenrechtlichen Allgemeinverfügung Nr. 25/2.1",
+      "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+25-3.html",
+      "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+25-3.pdf"
+    }
+  ]
+}

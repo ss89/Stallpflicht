@@ -1,0 +1,45 @@
+{
+  "jahr": 2026,
+  "events": [
+    {
+      "date": "2026-01-15",
+      "kreis_ars": "01056",
+      "kreis_name": "Pinneberg",
+      "av_number": "26/1",
+      "effect": "partial",
+      "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 26/1 zur Teilaufhebung der tierseuchenrechtlichen Allgemeinverfügung Nr. 25/1",
+      "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+26-1.html",
+      "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-1.pdf"
+    },
+    {
+      "date": "2026-03-17",
+      "kreis_ars": "01056",
+      "kreis_name": "Pinneberg",
+      "av_number": "26/2",
+      "effect": "partial",
+      "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 26/2 zur Teilaufhebung der tierseuchenrechtlichen Allgemeinverfügung Nr. 26/1",
+      "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+26-2.html",
+      "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-2.pdf"
+    },
+    {
+      "date": "2026-03-31",
+      "kreis_ars": "01056",
+      "kreis_name": "Pinneberg",
+      "av_number": "26/3",
+      "effect": "lifted",
+      "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 26/3 zur Aufhebung der Tierseuchenrechtlichen Allgemeinverfügung Nr. 26/2",
+      "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+26-3.html",
+      "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-3.pdf"
+    },
+    {
+      "date": "2026-11-05",
+      "kreis_ars": "01056",
+      "kreis_name": "Pinneberg",
+      "av_number": "26/4",
+      "effect": "active",
+      "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 26/4",
+      "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+26-4.html",
+      "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-4.pdf"
+    }
+  ]
+}

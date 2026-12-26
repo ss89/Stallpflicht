@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Über Stallpflicht Deutschland: Methodik (automatischer Scan, KI-Klassifikation, menschliche Prüfung), Daten und Korrektur-Kontakt.">
+<title>Über — Stallpflicht Deutschland</title>
+<link rel="stylesheet" href="css/site.css">
+<script>(function(){try{var t=localStorage.getItem("stallpflicht-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+</head>
+<body>
+<header id="topbar"></header>
+<main>
+  <h1>Über dieses Projekt</h1>
+
+  <p>
+    <strong>Stallpflicht Deutschland</strong> ist ein unabhängiger,
+    nicht kommerzieller Informationsdienst zum Stand der Stallpflicht
+    (Geflügelpest/HPAI) für Kreise in Deutschland — für Menschen, die
+    Haus- und Wassergeflügel draußen halten (Hühner, Enten, Gänse, sonstige
+    Vogelarten). Diese Seite ist <strong>nicht amtlich</strong>; maßgeblich
+    sind ausschließlich die Verlautbarungen der jeweiligen Kreise (siehe
+    <a href="impressum.html">rechtlichen Hinweis</a>).
+  </p>
+
+  <section class="legal-section">
+    <h2>Wie die Daten entstehen</h2>
+    <ol>
+      <li>
+        <strong>Automatischer Scan:</strong> Ein täglich laufender Workflow
+        durchsucht die amtlichen Bekanntmachungsseiten der Kreise (z. B.
+        Veröffentlichungen des Kreises Pinneberg) nach neuen
+        Allgemeinverfügungen und Bekanntmachungen zu Geflügelpest.
+      </li>
+      <li>
+        <strong>KI-gestützte Klassifikation:</strong> Ein Sprachmodell
+        extrahiert aus den Dokumenten die relevanten Angaben — Verfügungs-
+        und Aktenzeichen, Daten, Geltungsbereich und Wirkung (betroffen,
+        Teilaufhebung, Aufhebung). Jedes Ergebnis wird 1:1 mit seinem
+        Ursprungsdokument verlinkt (Webseite und PDF).
+      </li>
+      <li>
+        <strong>Menschliche Prüfung und Korrekturen:</strong> Gemeldete Fehler
+        werden geprüft und korrigiert; Demo-Daten sind immer deutlich als
+        solche gekennzeichnet.
+      </li>
+    </ol>
+  </section>
+
+  <section class="legal-section">
+    <h2>Daten und Lizenzen</h2>
+    <p>
+      Die Verlautbarungen und PDF-Dokumente stammen von den jeweiligen
+      Kreisen und deren Herausgebern; diese Seite verlinkt und zitiert sie mit
+      Quellenachweis. Kartenmaterial (Bundesländer, Kreise): © BKG (2026),
+      <a href="https://www.govdata.de/dl-de/by-2-0" rel="noopener">dl-de/by-2-0</a>,
+      Datenquelle BKG VG250; die Geometrien wurden für die Webdarstellung
+      vereinfacht. Details im <a href="impressum.html">Impressum</a> und im
+      Footer jeder Seite.
+    </p>
+  </section>
+
+  <section class="legal-section">
+    <h2>Demo-Phase</h2>
+    <p>
+      Derzeit werden für einzelne Kreise <strong>Demonstrationsdaten</strong>
+      angezeigt — sie sind Einträge, Verfügungen und Zonen als „Demo"
+      gekennzeichnet und ersetzen nicht die amtlichen Verlautbarungen. Der
+      reale Datenstrom (automatischer Scan + Veröffentlichung) wird mit der
+      Veröffentlichung dieser Seite live geschaltet.
+    </p>
+  </section>
+
+  <section class="legal-section">
+    <h2>Kontakt und Korrekturen</h2>
+    <p>
+      Fehler, Anregungen und Korrekturen bitte an:
+      <a data-cfg-contact href="mailto:stallpflicht-deutschland-daten-korrektur@x2d2.de">stallpflicht-deutschland-daten-korrektur@x2d2.de</a>
+    </p>
+    <p>
+      Aktuelle Statusmeldungen gibt es auch per Telegram-Bot (Symbol in der
+      Kopfzeile).
+    </p>
+  </section>
+</main>
+<footer id="sitefooter"></footer>
+<script src="js/config.js"></script>
+<script src="js/chrome.js"></script>
+<script src="js/data.js"></script>
+</body>
+</html>

@@ -1,0 +1,2144 @@
+{
+  "generated_at": "2026-12-22T09:22:26.230Z",
+  "last_run_status": "ok",
+  "kreise": {
+    "10041": {
+      "name": "Regionalverband Saarbrücken",
+      "bundesland": "sl",
+      "state": "unknown",
+      "source_portal_url": "https://www.saarland.de/mukmav/DE/portale/veterinaerwesen/informationen/tierseuchen/gefluegelpest"
+    },
+    "10042": {
+      "name": "Merzig-Wadern",
+      "bundesland": "sl",
+      "state": "unknown",
+      "source_portal_url": "https://www.saarland.de/mukmav/DE/portale/veterinaerwesen/informationen/tierseuchen/gefluegelpest"
+    },
+    "10043": {
+      "name": "Neunkirchen",
+      "bundesland": "sl",
+      "state": "unknown",
+      "source_portal_url": "https://www.saarland.de/mukmav/DE/portale/veterinaerwesen/informationen/tierseuchen/gefluegelpest"
+    },
+    "10044": {
+      "name": "Saarlouis",
+      "bundesland": "sl",
+      "state": "unknown",
+      "source_portal_url": "https://www.saarland.de/mukmav/DE/portale/veterinaerwesen/informationen/tierseuchen/gefluegelpest"
+    },
+    "10045": {
+      "name": "Saarpfalz-Kreis",
+      "bundesland": "sl",
+      "state": "unknown",
+      "source_portal_url": "https://www.saarland.de/mukmav/DE/portale/veterinaerwesen/informationen/tierseuchen/gefluegelpest"
+    },
+    "10046": {
+      "name": "St. Wendel",
+      "bundesland": "sl",
+      "state": "unknown",
+      "source_portal_url": "https://www.saarland.de/mukmav/DE/portale/veterinaerwesen/informationen/tierseuchen/gefluegelpest"
+    },
+    "11000": {
+      "name": "Berlin",
+      "bundesland": "be",
+      "state": "unknown",
+      "source_portal_url": "https://www.berlin.de/sen/verbraucherschutz/aufgaben/tierschutz/tierseuchen/gefluegelpest-vogelgrippe-267535.php"
+    },
+    "12051": {
+      "name": "Brandenburg an der Havel",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12052": {
+      "name": "Cottbus",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12053": {
+      "name": "Frankfurt (Oder)",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12054": {
+      "name": "Potsdam",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12060": {
+      "name": "Barnim",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12061": {
+      "name": "Dahme-Spreewald",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12062": {
+      "name": "Elbe-Elster",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12063": {
+      "name": "Havelland",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12064": {
+      "name": "Märkisch-Oderland",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12065": {
+      "name": "Oberhavel",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12066": {
+      "name": "Oberspreewald-Lausitz",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12067": {
+      "name": "Oder-Spree",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12068": {
+      "name": "Ostprignitz-Ruppin",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12069": {
+      "name": "Potsdam-Mittelmark",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12070": {
+      "name": "Prignitz",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12071": {
+      "name": "Spree-Neiße",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12072": {
+      "name": "Teltow-Fläming",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "12073": {
+      "name": "Uckermark",
+      "bundesland": "bb",
+      "state": "unknown"
+    },
+    "13003": {
+      "name": "Rostock (Stadt)",
+      "bundesland": "mv",
+      "state": "unknown",
+      "source_portal_url": "https://rathaus.rostock.de"
+    },
+    "13004": {
+      "name": "Schwerin (Stadt)",
+      "bundesland": "mv",
+      "state": "unknown",
+      "source_portal_url": "https://www.kreis-lup.de"
+    },
+    "13071": {
+      "name": "Mecklenburgische Seenplatte",
+      "bundesland": "mv",
+      "state": "unknown",
+      "source_portal_url": "https://www.lk-mecklenburgische-seenplatte.de"
+    },
+    "13072": {
+      "name": "Rostock (Landkreis)",
+      "bundesland": "mv",
+      "state": "unknown",
+      "source_portal_url": "https://www.landkreis-rostock.de"
+    },
+    "13073": {
+      "name": "Vorpommern-Rügen",
+      "bundesland": "mv",
+      "state": "unknown",
+      "source_portal_url": "https://www.lk-vr.de"
+    },
+    "13074": {
+      "name": "Nordwestmecklenburg",
+      "bundesland": "mv",
+      "state": "unknown",
+      "source_portal_url": "https://www.nordwestmecklenburg.de"
+    },
+    "13075": {
+      "name": "Vorpommern-Greifswald",
+      "bundesland": "mv",
+      "state": "unknown",
+      "source_portal_url": "https://www.kreis-vg.de"
+    },
+    "13076": {
+      "name": "Ludwigslust-Parchim",
+      "bundesland": "mv",
+      "state": "unknown",
+      "source_portal_url": "https://www.kreis-lup.de"
+    },
+    "14511": {
+      "name": "Chemnitz",
+      "bundesland": "sn",
+      "state": "unknown",
+      "source_portal_url": "https://www.chemnitz.de"
+    },
+    "14521": {
+      "name": "Erzgebirgskreis",
+      "bundesland": "sn",
+      "state": "unknown",
+      "source_portal_url": "https://www.erzgebirgskreis.de"
+    },
+    "14522": {
+      "name": "Mittelsachsen",
+      "bundesland": "sn",
+      "state": "unknown",
+      "source_portal_url": "https://www.landkreis-mittelsachsen.de"
+    },
+    "14523": {
+      "name": "Vogtlandkreis",
+      "bundesland": "sn",
+      "state": "unknown",
+      "source_portal_url": "https://www.vogtlandkreis.de"
+    },
+    "14524": {
+      "name": "Zwickau",
+      "bundesland": "sn",
+      "state": "unknown",
+      "source_portal_url": "https://www.landkreis-zwickau.de"
+    },
+    "14612": {
+      "name": "Dresden",
+      "bundesland": "sn",
+      "state": "unknown",
+      "source_portal_url": "https://www.dresden.de"
+    },
+    "14625": {
+      "name": "Bautzen",
+      "bundesland": "sn",
+      "state": "unknown",
+      "source_portal_url": "https://www.landkreis-bautzen.de"
+    },
+    "14626": {
+      "name": "Görlitz",
+      "bundesland": "sn",
+      "state": "unknown",
+      "source_portal_url": "http://www.kreis-goerlitz.de"
+    },
+    "14627": {
+      "name": "Meißen",
+      "bundesland": "sn",
+      "state": "unknown",
+      "source_portal_url": "https://www.kreis-meissen.de"
+    },
+    "14628": {
+      "name": "Sächsische Schweiz-Osterzgebirge",
+      "bundesland": "sn",
+      "state": "unknown",
+      "source_portal_url": "https://www.landratsamt-pirna.de"
+    },
+    "14713": {
+      "name": "Leipzig",
+      "bundesland": "sn",
+      "state": "unknown",
+      "source_portal_url": "https://www.leipzig.de"
+    },
+    "14729": {
+      "name": "Leipzig",
+      "bundesland": "sn",
+      "state": "unknown",
+      "source_portal_url": "https://www.landkreisleipzig.de"
+    },
+    "14730": {
+      "name": "Nordsachsen",
+      "bundesland": "sn",
+      "state": "unknown",
+      "source_portal_url": "https://www.landkreis-nordsachsen.de"
+    },
+    "15001": {
+      "name": "Dessau-Roßlau",
+      "bundesland": "st",
+      "state": "unknown",
+      "source_portal_url": "https://verwaltung.dessau-rosslau.de"
+    },
+    "15002": {
+      "name": "Halle (Saale)",
+      "bundesland": "st",
+      "state": "unknown",
+      "source_portal_url": "https://halle.de"
+    },
+    "15003": {
+      "name": "Magdeburg",
+      "bundesland": "st",
+      "state": "unknown",
+      "source_portal_url": "https://www.magdeburg.de"
+    },
+    "15081": {
+      "name": "Altmarkkreis Salzwedel",
+      "bundesland": "st",
+      "state": "unknown",
+      "source_portal_url": "https://www.altmarkkreis-salzwedel.de"
+    },
+    "15082": {
+      "name": "Anhalt-Bitterfeld",
+      "bundesland": "st",
+      "state": "unknown",
+      "source_portal_url": "https://www.anhalt-bitterfeld.de"
+    },
+    "15083": {
+      "name": "Börde",
+      "bundesland": "st",
+      "state": "unknown",
+      "source_portal_url": "https://www.landkreis-boerde.de"
+    },
+    "15084": {
+      "name": "Burgenlandkreis",
+      "bundesland": "st",
+      "state": "unknown",
+      "source_portal_url": "https://www.burgenlandkreis.de"
+    },
+    "15085": {
+      "name": "Harz",
+      "bundesland": "st",
+      "state": "unknown",
+      "source_portal_url": "https://www.kreis-hz.de"
+    },
+    "15086": {
+      "name": "Jerichower Land",
+      "bundesland": "st",
+      "state": "unknown",
+      "source_portal_url": "https://www.lkjl.de"
+    },
+    "15087": {
+      "name": "Mansfeld-Südharz",
+      "bundesland": "st",
+      "state": "unknown",
+      "source_portal_url": "https://www.mansfeldsuedharz.de"
+    },
+    "15088": {
+      "name": "Saalekreis",
+      "bundesland": "st",
+      "state": "unknown",
+      "source_portal_url": "https://www.saalekreis.de"
+    },
+    "15089": {
+      "name": "Salzlandkreis",
+      "bundesland": "st",
+      "state": "unknown",
+      "gray_reason": "Die amtliche Pressemitteilungen-Liste wird client-seitig per JavaScript gerendert (ionas-CMS) und ist nicht per Plain-HTTP abrufbar.",
+      "source_portal_url": "https://www.salzlandkreis.de"
+    },
+    "15090": {
+      "name": "Stendal",
+      "bundesland": "st",
+      "state": "unknown",
+      "source_portal_url": "https://www.landkreis-stendal.de"
+    },
+    "15091": {
+      "name": "Wittenberg",
+      "bundesland": "st",
+      "state": "unknown",
+      "source_portal_url": "https://www.landkreis-wittenberg.de"
+    },
+    "16051": {
+      "name": "Erfurt",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.erfurt.de"
+    },
+    "16052": {
+      "name": "Gera",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.gera.de"
+    },
+    "16053": {
+      "name": "Jena",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://startseite.jena.de/de"
+    },
+    "16054": {
+      "name": "Suhl",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.suhl.eu"
+    },
+    "16055": {
+      "name": "Weimar",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.weimar.de"
+    },
+    "16061": {
+      "name": "Eichsfeld",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.kreis-eic.de"
+    },
+    "16062": {
+      "name": "Nordhausen",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://landkreis-nordhausen.de"
+    },
+    "16063": {
+      "name": "Wartburgkreis",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.wartburgkreis.de"
+    },
+    "16064": {
+      "name": "Unstrut-Hainich-Kreis",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.unstrut-hainich-kreis.de"
+    },
+    "16065": {
+      "name": "Kyffhäuserkreis",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.kyffhaeuser.de"
+    },
+    "16066": {
+      "name": "Schmalkalden-Meiningen",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.lra-sm.de"
+    },
+    "16067": {
+      "name": "Gotha",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.landkreis-gotha.de"
+    },
+    "16068": {
+      "name": "Sömmerda",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.lra-soemmerda.de"
+    },
+    "16069": {
+      "name": "Hildburghausen",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.landkreis-hildburghausen.de"
+    },
+    "16070": {
+      "name": "Ilm-Kreis",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.ilm-kreis.de"
+    },
+    "16071": {
+      "name": "Weimarer Land",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://weimarerland.de"
+    },
+    "16072": {
+      "name": "Sonneberg",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.kreis-sonneberg.de"
+    },
+    "16073": {
+      "name": "Saalfeld-Rudolstadt",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://kreis-slf.de"
+    },
+    "16074": {
+      "name": "Saale-Holzland-Kreis",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.saaleholzlandkreis.de"
+    },
+    "16075": {
+      "name": "Saale-Orla-Kreis",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.saale-orla-kreis.de"
+    },
+    "16076": {
+      "name": "Greiz",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.landkreis-greiz.de"
+    },
+    "16077": {
+      "name": "Altenburger Land",
+      "bundesland": "th",
+      "state": "unknown",
+      "source_portal_url": "https://www.altenburgerland.de"
+    },
+    "08111": {
+      "name": "Stuttgart",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08115": {
+      "name": "Böblingen",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08116": {
+      "name": "Esslingen",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08117": {
+      "name": "Göppingen",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08118": {
+      "name": "Ludwigsburg",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08119": {
+      "name": "Rems-Murr-Kreis",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08121": {
+      "name": "Heilbronn",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08125": {
+      "name": "Heilbronn",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08126": {
+      "name": "Hohenlohekreis",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08127": {
+      "name": "Schwäbisch Hall",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08128": {
+      "name": "Main-Tauber-Kreis",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08135": {
+      "name": "Heidenheim",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08136": {
+      "name": "Ostalbkreis",
+      "bundesland": "bw",
+      "state": "unknown",
+      "gray_reason": "Die Domain liefert nur eine instabile Meta-Refresh-Shell (Migrationszustand, Weiterleitung auf test.ostalbkreis.de); die HPAI-Detailseite war nur sporadisch mit Inhalt erreichbar, meist lediglich die Shell — Zuverlässigkeit eingeschränkt."
+    },
+    "08211": {
+      "name": "Baden-Baden",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08212": {
+      "name": "Karlsruhe",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08215": {
+      "name": "Karlsruhe",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08216": {
+      "name": "Rastatt",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08221": {
+      "name": "Heidelberg",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08222": {
+      "name": "Mannheim",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08225": {
+      "name": "Neckar-Odenwald-Kreis",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08226": {
+      "name": "Rhein-Neckar-Kreis",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08231": {
+      "name": "Pforzheim",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08235": {
+      "name": "Calw",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08236": {
+      "name": "Enzkreis",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08237": {
+      "name": "Freudenstadt",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08311": {
+      "name": "Freiburg im Breisgau",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08315": {
+      "name": "Breisgau-Hochschwarzwald",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08316": {
+      "name": "Emmendingen",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08317": {
+      "name": "Ortenaukreis",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08325": {
+      "name": "Rottweil",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08326": {
+      "name": "Schwarzwald-Baar-Kreis",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08327": {
+      "name": "Tuttlingen",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08335": {
+      "name": "Konstanz",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08336": {
+      "name": "Lörrach",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08337": {
+      "name": "Waldshut",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08415": {
+      "name": "Reutlingen",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08416": {
+      "name": "Tübingen",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08417": {
+      "name": "Zollernalbkreis",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08421": {
+      "name": "Ulm",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08425": {
+      "name": "Alb-Donau-Kreis",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08426": {
+      "name": "Biberach",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08435": {
+      "name": "Bodenseekreis",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08436": {
+      "name": "Ravensburg",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "08437": {
+      "name": "Sigmaringen",
+      "bundesland": "bw",
+      "state": "unknown"
+    },
+    "09161": {
+      "name": "Ingolstadt",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09162": {
+      "name": "München",
+      "bundesland": "by",
+      "state": "unknown",
+      "source_portal_url": "https://stadt.muenchen.de/infos/amtliche-bekanntmachungen.html"
+    },
+    "09163": {
+      "name": "Rosenheim",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09171": {
+      "name": "Altötting",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09172": {
+      "name": "Berchtesgadener Land",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die amtliche Seite ist erreichbar (HTTP 200), aber der konkrete Publikationskanal wurde nicht verifiziert."
+    },
+    "09173": {
+      "name": "Bad Tölz-Wolfratshausen",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09174": {
+      "name": "Dachau",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09175": {
+      "name": "Ebersberg",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Verbindung zur Website ist aus dem Testnetz fehlgeschlagen (TLS-Fehler), der Inhalt konnte nicht verifiziert werden."
+    },
+    "09176": {
+      "name": "Eichstätt",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die amtliche Seite ist erreichbar (HTTP 200), aber der konkrete Publikationskanal wurde nicht verifiziert."
+    },
+    "09177": {
+      "name": "Erding",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09178": {
+      "name": "Freising",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09179": {
+      "name": "Fürstenfeldbruck",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09180": {
+      "name": "Garmisch-Partenkirchen",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Verbindung zur Website ist aus dem Testnetz fehlgeschlagen (TLS-Fehler), der Inhalt konnte nicht verifiziert werden."
+    },
+    "09181": {
+      "name": "Landsberg am Lech",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09182": {
+      "name": "Miesbach",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09183": {
+      "name": "Mühldorf a.Inn",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09184": {
+      "name": "München",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09185": {
+      "name": "Neuburg-Schrobenhausen",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09186": {
+      "name": "Pfaffenhofen a.d.Ilm",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09187": {
+      "name": "Rosenheim",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09188": {
+      "name": "Starnberg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09189": {
+      "name": "Traunstein",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09190": {
+      "name": "Weilheim-Schongau",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09261": {
+      "name": "Landshut",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09262": {
+      "name": "Passau",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09263": {
+      "name": "Straubing",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09271": {
+      "name": "Deggendorf",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09272": {
+      "name": "Freyung-Grafenau",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Domain ließ sich nicht auflösen (NXDOMAIN); die echte amtliche Domain ist unbekannt, ein Publikationskanal wurde daher nicht verifiziert."
+    },
+    "09273": {
+      "name": "Kelheim",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09274": {
+      "name": "Landshut",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09275": {
+      "name": "Passau",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09276": {
+      "name": "Regen",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09277": {
+      "name": "Rottal-Inn",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09278": {
+      "name": "Straubing-Bogen",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09279": {
+      "name": "Dingolfing-Landau",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09361": {
+      "name": "Amberg",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die amtliche Seite ist erreichbar (HTTP 200), aber der Publikationskanal wurde nicht verifiziert."
+    },
+    "09362": {
+      "name": "Regensburg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09363": {
+      "name": "Weiden i.d.OPf.",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09371": {
+      "name": "Amberg-Sulzbach",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Seite existiert, liefert den Inhalt aber nur per JS-Redirect; der amtliche Meldungskanal konnte daher nicht maschinell verifiziert werden."
+    },
+    "09372": {
+      "name": "Cham",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09373": {
+      "name": "Neumarkt i.d.OPf.",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09374": {
+      "name": "Neustadt a.d.Waldnaab",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Seite ist erreichbar, der Publikationskanal wurde jedoch nicht verifiziert (Kanal nicht pinpointiert)."
+    },
+    "09375": {
+      "name": "Regensburg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09376": {
+      "name": "Schwandorf",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09377": {
+      "name": "Tirschenreuth",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Verbindung zur Website ist aus dem Testnetz fehlgeschlagen (TLS-Fehler), der Inhalt konnte nicht verifiziert werden."
+    },
+    "09461": {
+      "name": "Bamberg",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die amtliche Seite ist erreichbar (HTTP 200), aber der Publikationskanal wurde nicht verifiziert."
+    },
+    "09462": {
+      "name": "Bayreuth",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09463": {
+      "name": "Coburg",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die amtliche Seite ist erreichbar (HTTP 200), aber der Publikationskanal wurde nicht verifiziert."
+    },
+    "09464": {
+      "name": "Hof",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09471": {
+      "name": "Bamberg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09472": {
+      "name": "Bayreuth",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09473": {
+      "name": "Coburg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09474": {
+      "name": "Forchheim",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Verbindung zur Website ist aus dem Testnetz fehlgeschlagen (TLS-Fehler), der Inhalt konnte nicht verifiziert werden."
+    },
+    "09475": {
+      "name": "Hof",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09476": {
+      "name": "Kronach",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09477": {
+      "name": "Kulmbach",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09478": {
+      "name": "Lichtenfels",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09479": {
+      "name": "Wunsiedel i.Fichtelgebirge",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09561": {
+      "name": "Ansbach",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09562": {
+      "name": "Erlangen",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09563": {
+      "name": "Fürth",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Seite antwortet mit HTTP 403 (Bot-Schutz); der amtliche Meldungskanal konnte nicht maschinell verifiziert werden."
+    },
+    "09564": {
+      "name": "Nürnberg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09565": {
+      "name": "Schwabach",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die versuchte Domain (stadt-schwabach.de) war nicht erreichbar, die Alternative (swabach.de) ist leer; die echte amtliche Domain ist nicht verifiziert."
+    },
+    "09571": {
+      "name": "Ansbach",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09572": {
+      "name": "Erlangen-Höchstadt",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Domain ließ sich nicht auflösen (NXDOMAIN); die echte amtliche Domain ist unbekannt, ein Publikationskanal wurde daher nicht verifiziert."
+    },
+    "09573": {
+      "name": "Fürth",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Seite antwortet mit HTTP 403 (Bot-Schutz); der amtliche Meldungskanal konnte nicht maschinell verifiziert werden."
+    },
+    "09574": {
+      "name": "Nürnberger Land",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09575": {
+      "name": "Neustadt a.d.Aisch-Bad Windsheim",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Domain ließ sich nicht auflösen (NXDOMAIN); die echte amtliche Domain ist unbekannt, ein Publikationskanal wurde daher nicht verifiziert."
+    },
+    "09576": {
+      "name": "Roth",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09577": {
+      "name": "Weißenburg-Gunzenhausen",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09661": {
+      "name": "Aschaffenburg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09662": {
+      "name": "Schweinfurt",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09663": {
+      "name": "Würzburg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09671": {
+      "name": "Aschaffenburg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09672": {
+      "name": "Bad Kissingen",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Es konnte nur der HTTP-Status (200) verifiziert werden; Inhalt und Publikationskanal sind ungeprüft."
+    },
+    "09673": {
+      "name": "Rhön-Grabfeld",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Domain ist geparkt (es wird nur eine Default-Seite ausgeliefert); die echte amtliche Domain ist unbekannt."
+    },
+    "09674": {
+      "name": "Haßberge",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "TLS-Zertifikat-Mismatch; die Seite ist nur über eine 301-Schleife erreichbar, der Inhalt konnte nicht verifiziert werden."
+    },
+    "09675": {
+      "name": "Kitzingen",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09676": {
+      "name": "Miltenberg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09677": {
+      "name": "Main-Spessart",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09678": {
+      "name": "Schweinfurt",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09679": {
+      "name": "Würzburg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09761": {
+      "name": "Augsburg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09762": {
+      "name": "Kaufbeuren",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09763": {
+      "name": "Kempten (Allgäu)",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09764": {
+      "name": "Memmingen",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09771": {
+      "name": "Aichach-Friedberg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09772": {
+      "name": "Augsburg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09773": {
+      "name": "Dillingen a.d.Donau",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09774": {
+      "name": "Günzburg",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09775": {
+      "name": "Neu-Ulm",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Domain ist geparkt (es wird eine kommerzielle Platzhalterseite ausgeliefert); die echte amtliche Domain ist unbekannt."
+    },
+    "09776": {
+      "name": "Lindau (Bodensee)",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09777": {
+      "name": "Ostallgäu",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09778": {
+      "name": "Unterallgäu",
+      "bundesland": "by",
+      "state": "unknown"
+    },
+    "09779": {
+      "name": "Donau-Ries",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die amtliche Seite ist erreichbar (HTTP 200), aber der Publikationskanal wurde nicht verifiziert."
+    },
+    "09780": {
+      "name": "Oberallgäu",
+      "bundesland": "by",
+      "state": "unknown",
+      "gray_reason": "Die Verbindung zur Website ist aus dem Testnetz fehlgeschlagen (TLS-Fehler); die Alternativdomain oberallgaeu.de ist eine Tourismus-Seite, nicht der amtliche Kreis-Kanal."
+    },
+    "04011": {
+      "name": "Bremen",
+      "bundesland": "hb",
+      "state": "unknown",
+      "source_portal_url": "https://www.amtliche-bekanntmachungen.bremen.de/"
+    },
+    "04012": {
+      "name": "Bremerhaven",
+      "bundesland": "hb",
+      "state": "unknown",
+      "source_portal_url": "https://www.amtliche-bekanntmachungen.bremen.de/"
+    },
+    "06411": {
+      "name": "Darmstadt",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06412": {
+      "name": "Frankfurt am Main",
+      "bundesland": "he",
+      "state": "unknown",
+      "gray_reason": "Die amtliche Meldeseite des Ordnungsamts ist durch Bot-Schutz (Cloudflare) geschützt (HTTP 403) und per Plain-HTTP nicht abrufbar."
+    },
+    "06413": {
+      "name": "Offenbach am Main",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06414": {
+      "name": "Wiesbaden",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06415": {
+      "name": "Hanau",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06431": {
+      "name": "Bergstraße",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06432": {
+      "name": "Darmstadt-Dieburg",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06433": {
+      "name": "Groß-Gerau",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06434": {
+      "name": "Hochtaunuskreis",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06435": {
+      "name": "Main-Kinzig-Kreis",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06436": {
+      "name": "Main-Taunus-Kreis",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06437": {
+      "name": "Odenwaldkreis",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06438": {
+      "name": "Offenbach",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06439": {
+      "name": "Rheingau-Taunus-Kreis",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06440": {
+      "name": "Wetteraukreis",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06531": {
+      "name": "Gießen",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06532": {
+      "name": "Lahn-Dill-Kreis",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06533": {
+      "name": "Limburg-Weilburg",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06534": {
+      "name": "Marburg-Biedenkopf",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06535": {
+      "name": "Vogelsbergkreis",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06611": {
+      "name": "Kassel",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06631": {
+      "name": "Fulda",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06632": {
+      "name": "Hersfeld-Rotenburg",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06633": {
+      "name": "Kassel",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06634": {
+      "name": "Schwalm-Eder-Kreis",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06635": {
+      "name": "Waldeck-Frankenberg",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "06636": {
+      "name": "Werra-Meißner-Kreis",
+      "bundesland": "he",
+      "state": "unknown"
+    },
+    "02000": {
+      "name": "Hamburg",
+      "bundesland": "hh",
+      "state": "unknown"
+    },
+    "03101": {
+      "name": "Braunschweig (Stadt)",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03102": {
+      "name": "Salzgitter",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03103": {
+      "name": "Wolfsburg",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03151": {
+      "name": "Gifhorn",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03153": {
+      "name": "Goslar",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03154": {
+      "name": "Helmstedt",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03155": {
+      "name": "Northeim",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03157": {
+      "name": "Peine",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03158": {
+      "name": "Wolfenbüttel",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03159": {
+      "name": "Göttingen",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03241": {
+      "name": "Region Hannover",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03251": {
+      "name": "Diepholz",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03252": {
+      "name": "Hameln-Pyrmont",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03254": {
+      "name": "Hildesheim",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03255": {
+      "name": "Holzminden",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03256": {
+      "name": "Nienburg (Weser)",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03257": {
+      "name": "Schaumburg",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03351": {
+      "name": "Celle",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03352": {
+      "name": "Cuxhaven",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03353": {
+      "name": "Harburg",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03354": {
+      "name": "Lüchow-Dannenberg",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03355": {
+      "name": "Lüneburg",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03356": {
+      "name": "Osterholz",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03357": {
+      "name": "Rotenburg (Wümme)",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03358": {
+      "name": "Heidekreis",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03359": {
+      "name": "Stade",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03360": {
+      "name": "Uelzen",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03361": {
+      "name": "Verden",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03401": {
+      "name": "Delmenhorst",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03402": {
+      "name": "Emden",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03403": {
+      "name": "Oldenburg (Oldb, Stadt)",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03404": {
+      "name": "Osnabrück (Stadt)",
+      "bundesland": "ni",
+      "state": "unknown",
+      "source_portal_url": "https://osnabrueck.de/"
+    },
+    "03405": {
+      "name": "Wilhelmshaven",
+      "bundesland": "ni",
+      "state": "unknown",
+      "source_portal_url": "https://wilhelmshaven.de/"
+    },
+    "03451": {
+      "name": "Ammerland",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03452": {
+      "name": "Aurich",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03453": {
+      "name": "Cloppenburg",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03454": {
+      "name": "Emsland",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03455": {
+      "name": "Friesland",
+      "bundesland": "ni",
+      "state": "unknown",
+      "source_portal_url": "https://friesland.de/"
+    },
+    "03456": {
+      "name": "Grafschaft Bentheim",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03457": {
+      "name": "Leer",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03458": {
+      "name": "Oldenburg (Landkreis)",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03459": {
+      "name": "Osnabrück (Landkreis)",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03460": {
+      "name": "Vechta",
+      "bundesland": "ni",
+      "state": "unknown"
+    },
+    "03461": {
+      "name": "Wesermarsch",
+      "bundesland": "ni",
+      "state": "unknown",
+      "source_portal_url": "https://wesermarsch.de/"
+    },
+    "03462": {
+      "name": "Wittmund",
+      "bundesland": "ni",
+      "state": "unknown",
+      "source_portal_url": "https://landkreis-wittmund.de/"
+    },
+    "05111": {
+      "name": "Düsseldorf",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05112": {
+      "name": "Duisburg",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05113": {
+      "name": "Essen",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05114": {
+      "name": "Krefeld",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05116": {
+      "name": "Mönchengladbach",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05117": {
+      "name": "Mülheim an der Ruhr",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05119": {
+      "name": "Oberhausen",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05120": {
+      "name": "Remscheid",
+      "bundesland": "nw",
+      "state": "unknown",
+      "gray_reason": "Amtliche Website durch Bot-Schutz (Cloudflare) geschützt – HTTP 403 bei Plain-HTTP-Abruf, Geflügelpest-Kanal nicht verifizierbar."
+    },
+    "05122": {
+      "name": "Solingen",
+      "bundesland": "nw",
+      "state": "unknown",
+      "gray_reason": "Amtliche Website durch F5-WAF geschützt – Antwort „Request Rejected\", amtlicher Kanal mit Plain-HTTP nicht abrufbar."
+    },
+    "05124": {
+      "name": "Wuppertal",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05154": {
+      "name": "Kleve",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05158": {
+      "name": "Mettmann",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05162": {
+      "name": "Rhein-Kreis Neuss",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05166": {
+      "name": "Viersen",
+      "bundesland": "nw",
+      "state": "unknown",
+      "source_portal_url": "https://www.presse-service.de/meldungen.aspx?ps_id=1381"
+    },
+    "05170": {
+      "name": "Wesel",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05314": {
+      "name": "Bonn",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05315": {
+      "name": "Köln",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05316": {
+      "name": "Leverkusen",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05334": {
+      "name": "Städteregion Aachen",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05358": {
+      "name": "Düren",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05362": {
+      "name": "Rhein-Erft-Kreis",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05366": {
+      "name": "Euskirchen",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05370": {
+      "name": "Heinsberg",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05374": {
+      "name": "Oberbergischer Kreis",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05378": {
+      "name": "Rheinisch-Bergischer Kreis",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05382": {
+      "name": "Rhein-Sieg-Kreis",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05512": {
+      "name": "Bottrop",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05513": {
+      "name": "Gelsenkirchen",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05515": {
+      "name": "Münster",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05554": {
+      "name": "Borken",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05558": {
+      "name": "Coesfeld",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05562": {
+      "name": "Recklinghausen",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05566": {
+      "name": "Steinfurt",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05570": {
+      "name": "Warendorf",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05711": {
+      "name": "Bielefeld",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05754": {
+      "name": "Gütersloh",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05758": {
+      "name": "Herford",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05762": {
+      "name": "Höxter",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05766": {
+      "name": "Lippe",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05770": {
+      "name": "Minden-Lübbecke",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05774": {
+      "name": "Paderborn",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05911": {
+      "name": "Bochum",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05913": {
+      "name": "Dortmund",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05914": {
+      "name": "Hagen",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05915": {
+      "name": "Hamm",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05916": {
+      "name": "Herne",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05954": {
+      "name": "Ennepe-Ruhr-Kreis",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05958": {
+      "name": "Hochsauerlandkreis",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05962": {
+      "name": "Märkischer Kreis",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05966": {
+      "name": "Olpe",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05970": {
+      "name": "Siegen-Wittgenstein",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05974": {
+      "name": "Soest",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "05978": {
+      "name": "Unna",
+      "bundesland": "nw",
+      "state": "unknown"
+    },
+    "07111": {
+      "name": "Koblenz",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07131": {
+      "name": "Ahrweiler",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07132": {
+      "name": "Altenkirchen (Westerwald)",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07133": {
+      "name": "Bad Kreuznach",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07134": {
+      "name": "Birkenfeld",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07135": {
+      "name": "Cochem-Zell",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07137": {
+      "name": "Mayen-Koblenz",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07138": {
+      "name": "Neuwied",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07140": {
+      "name": "Rhein-Hunsrück-Kreis",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07141": {
+      "name": "Rhein-Lahn-Kreis",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07143": {
+      "name": "Westerwaldkreis",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07211": {
+      "name": "Trier",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07231": {
+      "name": "Bernkastel-Wittlich",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07232": {
+      "name": "Eifelkreis Bitburg-Prüm",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07233": {
+      "name": "Vulkaneifel",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07235": {
+      "name": "Trier-Saarburg",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07311": {
+      "name": "Frankenthal (Pfalz)",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07312": {
+      "name": "Kaiserslautern (Stadt)",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07313": {
+      "name": "Landau in der Pfalz",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07314": {
+      "name": "Ludwigshafen am Rhein",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07315": {
+      "name": "Mainz",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07316": {
+      "name": "Neustadt an der Weinstraße",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07317": {
+      "name": "Pirmasens",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07318": {
+      "name": "Speyer",
+      "bundesland": "rp",
+      "state": "unknown",
+      "gray_reason": "Keine abrufbare amtliche Quelle gefunden — die Stadt-Website (Metropolis) ist zwar erreichbar, es wurde aber kein News- oder Bekanntmachungs-Kanal in Homepage oder Sitemap gefunden (alle Kandidatenpfade 404); nur manuelle Kuratierung möglich."
+    },
+    "07319": {
+      "name": "Worms",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07320": {
+      "name": "Zweibrücken",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07331": {
+      "name": "Alzey-Worms",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07332": {
+      "name": "Bad Dürkheim",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07333": {
+      "name": "Donnersbergkreis",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07334": {
+      "name": "Germersheim",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07335": {
+      "name": "Kaiserslautern (Landkreis)",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07336": {
+      "name": "Kusel",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07337": {
+      "name": "Südliche Weinstraße",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07338": {
+      "name": "Rhein-Pfalz-Kreis",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07339": {
+      "name": "Mainz-Bingen",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "07340": {
+      "name": "Südwestpfalz",
+      "bundesland": "rp",
+      "state": "unknown"
+    },
+    "01001": {
+      "name": "Flensburg",
+      "bundesland": "sh",
+      "state": "unknown"
+    },
+    "01002": {
+      "name": "Kiel",
+      "bundesland": "sh",
+      "state": "unknown"
+    },
+    "01003": {
+      "name": "Lübeck",
+      "bundesland": "sh",
+      "state": "unknown"
+    },
+    "01004": {
+      "name": "Neumünster",
+      "bundesland": "sh",
+      "state": "unknown"
+    },
+    "01051": {
+      "name": "Dithmarschen",
+      "bundesland": "sh",
+      "state": "unknown"
+    },
+    "01053": {
+      "name": "Herzogtum Lauenburg",
+      "bundesland": "sh",
+      "state": "unknown"
+    },
+    "01054": {
+      "name": "Nordfriesland",
+      "bundesland": "sh",
+      "state": "unknown"
+    },
+    "01055": {
+      "name": "Ostholstein",
+      "bundesland": "sh",
+      "state": "unknown"
+    },
+    "01056": {
+      "name": "Pinneberg",
+      "bundesland": "sh",
+      "state": "active",
+      "partial": true,
+      "av_number": "26/4",
+      "state_since": "2026-11-05",
+      "effective_from": "2026-11-05",
+      "scope_note": "Tierseuchenrechtliche Allgemeinverfügung Nr. 26/4 des Kreises Pinneberg vom 05.11.2026: Teile der 10-km-Überwachungszone um den Ausbruchsbetrieb in der Gemeinde Hagen (Kreis Segeberg) reichen in den Kreis Pinneberg hinein; für den dortigen Bereich werden eine Überwachungszone, Stallpflicht und weitere Haltungsmaßnahmen festgelegt. Der genaue Zonenverlauf und die Details sind nur im PDF-Anhang enthalten.",
+      "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+26-4.html",
+      "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-4.pdf",
+      "source_portal_url": "https://www.kreis-pinneberg.de/Gefluegelpest.html"
+    },
+    "01057": {
+      "name": "Plön",
+      "bundesland": "sh",
+      "state": "unknown"
+    },
+    "01058": {
+      "name": "Rendsburg-Eckernförde",
+      "bundesland": "sh",
+      "state": "unknown"
+    },
+    "01059": {
+      "name": "Schleswig-Flensburg",
+      "bundesland": "sh",
+      "state": "unknown"
+    },
+    "01060": {
+      "name": "Segeberg",
+      "bundesland": "sh",
+      "state": "unknown",
+      "gray_reason": "Die amtlichen Kanäle sind durch Bot-Schutz (CrowdSec-JS-Challenge) geschützt – Plain-HTTP-Abruf (curl/n8n HTTP-Request) liefert die Challenge-Seite statt Inhalt oder PDF, auch auf den PDF-Download-Routen."
+    },
+    "01061": {
+      "name": "Steinburg",
+      "bundesland": "sh",
+      "state": "unknown"
+    },
+    "01062": {
+      "name": "Stormarn",
+      "bundesland": "sh",
+      "state": "unknown"
+    }
+  },
+  "circles": [
+    {
+      "id": "hagen-segeberg-schutzzone-3km",
+      "lat": 53.7675,
+      "lon": 10.064,
+      "radius_m": 3000,
+      "kind": "schutzone",
+      "status": "active",
+      "label": "3-km-Schutzzone um den Ausbruchsbetrieb in der Gemeinde Hagen (Kreis Segeberg) – Demo-Geometrie",
+      "source_url": "https://www.segeberg.de/PDF/Tierseuchenrechtliche_Allgemeinverf%C3%BCgung_vom_05_11_2026_Gefl%C3%BCgelpest_in_Hagen_Schutz_und_%C3%9Cberwachungszone_.PDF?Ext=PDF&ObjID=3400&ObjLa=1&ObjSvrID=3466&WTR=1&_ts=1793885089"
+    },
+    {
+      "id": "hagen-segeberg-ueberwachungszone-10km",
+      "lat": 53.7675,
+      "lon": 10.064,
+      "radius_m": 10000,
+      "kind": "ueberwachungzone",
+      "status": "active",
+      "label": "10-km-Überwachungszone um den Ausbruchsbetrieb in der Gemeinde Hagen (Kreis Segeberg), greift in Teile des Kreises Pinneberg hinein – Demo-Geometrie",
+      "source_url": "https://www.segeberg.de/PDF/Tierseuchenrechtliche_Allgemeinverf%C3%BCgung_vom_05_11_2026_Gefl%C3%BCgelpest_in_Hagen_Schutz_und_%C3%9Cberwachungszone_.PDF?Ext=PDF&ObjID=3400&ObjLa=1&ObjSvrID=3466&WTR=1&_ts=1793885089"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Stallpflicht-Status für Kreise in Deutschland — Karte, Liste der betroffenen Kreise und Geschichte.">
+<title>Karte — Stallpflicht Deutschland</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/site.css">
+<script>(function(){try{var t=localStorage.getItem("stallpflicht-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+</head>
+<body>
+<header id="topbar"></header>
+<main>
+  <div class="map-toolbar">
+    <label for="kreis-search">Kreis</label>
+    <input id="kreis-search" type="search" list="kreis-list" placeholder="Name eingeben…" autocomplete="off">
+    <datalist id="kreis-list"></datalist>
+    <label for="bundesland-select">Bundesland</label>
+    <select id="bundesland-select">
+      <option value="">Gesamtansicht</option>
+    </select>
+  </div>
+  <div id="map" aria-label="Karte: Stallpflicht in Deutschland"></div>
+  <section class="legend" aria-label="Legende">
+    <h2>Legende</h2>
+    <ul>
+      <li><span class="sw sw-active"></span> Stallpflicht verhängt – im gesamten Kreis (Details im Kreis)</li>
+      <li><span class="sw sw-active" aria-hidden="true"></span> Rote Fläche = Zone um den Ausbruchsbetrieb — Stallpflicht gilt nur innerhalb dieser Fläche</li>
+      <li><span class="sw sw-inactive"></span> Stallpflicht aufgehoben – oder teilweise betroffen (dann zählt nur die rote Zone)</li>
+      <li><span aria-hidden="true">ℹ️</span> Teilweise betroffen, Zonen-Fläche unbekannt (hellrot)</li>
+      <li><span class="sw sw-unknown"></span> Weiß = kein Datenstand</li>
+      <li><span class="sw sw-schutz"></span> Schutzzone (3 km)</li>
+      <li><span class="sw sw-ueberwachung"></span> Überwachungszone (10 km)</li>
+      <li><span class="dot-outbreak" aria-hidden="true"></span> Ausbruchsbetrieb</li>
+      <li><span class="badge" aria-hidden="true">2</span> Betroffene Kreise im Bundesland</li>
+      <li><span aria-hidden="true">🕒</span> Stallpflicht angekündigt – noch nicht in Kraft („In Kraft ab: …“)</li>
+    </ul>
+  </section>
+</main>
+
+<dialog id="kreis-sheet" aria-labelledby="sheet-title"></dialog>
+<footer id="sitefooter"></footer>
+<script src="js/config.js"></script>
+<script src="js/chrome.js"></script>
+<script src="js/data.js"></script>
+<script src="js/sheet.js"></script>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="js/map.js"></script>
+</body>
+</html>
