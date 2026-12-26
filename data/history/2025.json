@@ -2,6 +2,26 @@
   "jahr": 2025,
   "events": [
     {
+      "date": "2025-05-14",
+      "kreis_ars": "03352",
+      "kreis_name": "Cuxhaven",
+      "av_number": "06/2026",
+      "effect": "unclear",
+      "title": "Informationen zur Geflügelpest »",
+      "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Informationen-zur-Gefl%C3%BCgelpest.php?object=tx,2736.6&ModID=7&FID=578.2809.1&NavID=3189.71",
+      "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479?La=1"
+    },
+    {
+      "date": "2025-10-21",
+      "kreis_ars": "16077",
+      "kreis_name": "Altenburger Land",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung zur Festlegung von Biosicherheitsmaßnahmen in Betrieben mit Geflügel und anderen in Gefangenschaft gehaltenen Vögeln in Thüringen",
+      "source_url": "https://www.altenburgerland.de/de/oeffentliche-bekanntmachungen/allgemeinverfuegungen",
+      "pdf_url": "/media/full/32917/Allgemeinverfuegung-ueber-den-Vollzug-besonderer-Massnahmen-zur-Verhinderung-eine-Verbreitung-der-Windpocken-nach-28-Abs-1-Satz-1-34-Abs-1-Satz-1-und-2-IfSG-DRK-Kindergarten-Holzhaus-und-Staatl-Grundschule-Nobitz.pdf"
+    },
+    {
       "date": "2025-10-27",
       "kreis_ars": "01056",
       "kreis_name": "Pinneberg",
@@ -10,6 +30,46 @@
       "title": "Tierseuchenrechtlichen Allgemeinverfügung Nr. 25/1",
       "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+25-1.html",
       "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+25-1.pdf"
+    },
+    {
+      "date": "2025-10-28",
+      "kreis_ars": "12071",
+      "kreis_name": "Spree-Neiße",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Tierseuchenallgemeinverf�gung �ber die Anordnung von Ma�nahmen zum Schutz gegen die Gefl�gelpest",
+      "source_url": "https://www.lkspn.de/aktuelles/aktuelles-landkreis-spree-neisse/pressemitteilungen/53017-tierseuchenallgemeinverfugung-uber-die-anordnung-von-massnahmen-zum-schutz-gegen-die-geflugelpest.html",
+      "pdf_url": ""
+    },
+    {
+      "date": "2025-11-03",
+      "kreis_ars": "12071",
+      "kreis_name": "Spree-Neiße",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Ausbruch der Gefl�gelpest in einer Kleinsthaltung mit H�hnern in Spree-Nei�e",
+      "source_url": "https://www.lkspn.de/aktuelles/aktuelles-landkreis-spree-neisse/pressemitteilungen/53065-ausbruch-der-geflugelpest-in-einer-kleinsthaltung-mit-huhnern-in-spree-neisse.html",
+      "pdf_url": ""
+    },
+    {
+      "date": "2025-11-04",
+      "kreis_ars": "16076",
+      "kreis_name": "Greiz",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung zum Schutz gegen die Geflügelpest - Bedingungen für die Durchführung von Geflügelausstellungen und Veranstaltungen anderer Art (...) vom 04.11.2025",
+      "source_url": "https://www.landkreis-greiz.de/fileadmin/%C3%96ffentliche_Bekanntgaben/Allgemeinverfuegung_Gefluegelausstellungen.pdf",
+      "pdf_url": ""
+    },
+    {
+      "date": "2025-11-12",
+      "kreis_ars": "16076",
+      "kreis_name": "Greiz",
+      "av_number": "",
+      "effect": "active",
+      "title": "Allgemeinverfügung zur Aufstallung in ornithologisch ausgewiesenen Risikogebieten vom 12.11.2025",
+      "source_url": "https://www.landkreis-greiz.de/fileadmin/%C3%96ffentliche_Bekanntgaben/Allgemeinverfuegung_Aufstallung_Risikogebiete.pdf",
+      "pdf_url": ""
     },
     {
       "date": "2025-11-19",
@@ -22,7 +82,7 @@
       "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+25-2.pdf"
     },
     {
-      "date": "2025-11-24",
+      "date": "2025-11-25",
       "kreis_ars": "01056",
       "kreis_name": "Pinneberg",
       "av_number": "25/2.1",
