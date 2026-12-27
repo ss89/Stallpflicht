@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T05:54:12.906+01:00",
-  "last_run_status": "error",
+  "generated_at": "2026-12-27T15:49:59.821+01:00",
+  "last_run_status": "ok",
   "kreise": {
     "10041": {
       "name": "Regionalverband Saarbrücken",
@@ -175,6 +175,7 @@
       "name": "Vorpommern-Greifswald",
       "bundesland": "mv",
       "state": "unknown",
+      "partial": true,
       "source_portal_url": "https://www.kreis-vg.de"
     },
     "13076": {
@@ -1552,7 +1553,11 @@
     "03454": {
       "name": "Emsland",
       "bundesland": "ni",
-      "state": "unknown"
+      "state": "active",
+      "state_since": "2026-12-07",
+      "effective_from": "2026-12-07",
+      "scope_note": "Allgemeinverfügung des Landkreises Emsland: sofortige Aufstallungspflicht für sämtliches Geflügel (Hühner, Truthühner, Perlhühner, Rebhühner, Fasane, Laufvögel, Wachteln, Enten, Gänse) in Haltungen mit mehr als 50 Tieren im gesamten Landkreis; Ausnahmen für Haltungen bis 50 Tiere. Zusätzlich Überwachungszone um die Samtgemeinde Emlichheim, die Teilbereiche der Gemeinde Twist umfasst – dort Teilausstallungsverbot, Transportbeschränkungen für Geflügel/Eier und verschärfte Hygiene-/Biosicherheitsmaßnahmen; Aufhebung frühestens nach 30 Tagen. Stallpflicht gilt bis auf Weiteres.",
+      "source_url": "https://emsland.de/de/aktuelles/meldungen/pressemitteilungen/Aufstallungspflicht.php"
     },
     "03455": {
       "name": "Friesland",
