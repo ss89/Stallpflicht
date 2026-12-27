@@ -2,6 +2,26 @@
   "jahr": 2025,
   "events": [
     {
+      "date": "2025-02-03",
+      "kreis_ars": "12069",
+      "kreis_name": "Potsdam-Mittelmark",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Tierseuchenallgemeinverfügung zum Schutz gegen die Geflügelpest bei Nutzgeflügel vom 03.02.2025",
+      "source_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2026/januar/02_AV_Ueberwachungszone_03_02_26_final.pdf",
+      "pdf_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2026/januar/02_AV_Ueberwachungszone_03_02_26_final.pdf"
+    },
+    {
+      "date": "2025-02-20",
+      "kreis_ars": "13075",
+      "kreis_name": "Vorpommern-Greifswald",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "Bekanntmachung zum Ausbruch der Hochpathogenen Aviären Influenza (HPAI, Geflügelpest) in einem Hausgeflügelbestand in Dersekow_vom 20.02.2025_veröffentlicht am 20.02.2025",
+      "source_url": "https://www.kreis-vg.de/media/custom/3079_8453_1.PDF?1740048934",
+      "pdf_url": "https://www.kreis-vg.de/media/custom/3079_8453_1.PDF?1740048934"
+    },
+    {
       "date": "2025-05-14",
       "kreis_ars": "03352",
       "kreis_name": "Cuxhaven",
@@ -12,6 +32,16 @@
       "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479?La=1"
     },
     {
+      "date": "2025-10-20",
+      "kreis_ars": "12069",
+      "kreis_name": "Potsdam-Mittelmark",
+      "av_number": "51/091.0",
+      "effect": "unclear",
+      "title": "Tierseuchenallgemeinverfügung zum Schutz gegen die Geflügelpest bei Nutzgeflügel vom 20.10.2025",
+      "source_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2025/oktober/18-av-schutz-und-ueberwachungszone-ai-weseram.pdf",
+      "pdf_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2025/oktober/18-av-schutz-und-ueberwachungszone-ai-weseram.pdf"
+    },
+    {
       "date": "2025-10-21",
       "kreis_ars": "16077",
       "kreis_name": "Altenburger Land",
@@ -20,6 +50,46 @@
       "title": "Tierseuchenbehördliche Allgemeinverfügung zur Festlegung von Biosicherheitsmaßnahmen in Betrieben mit Geflügel und anderen in Gefangenschaft gehaltenen Vögeln in Thüringen",
       "source_url": "https://www.altenburgerland.de/de/oeffentliche-bekanntmachungen/allgemeinverfuegungen",
       "pdf_url": "/media/full/32917/Allgemeinverfuegung-ueber-den-Vollzug-besonderer-Massnahmen-zur-Verhinderung-eine-Verbreitung-der-Windpocken-nach-28-Abs-1-Satz-1-34-Abs-1-Satz-1-und-2-IfSG-DRK-Kindergarten-Holzhaus-und-Staatl-Grundschule-Nobitz.pdf"
+    },
+    {
+      "date": "2025-10-21",
+      "kreis_ars": "13075",
+      "kreis_name": "Vorpommern-Greifswald",
+      "av_number": "",
+      "effect": "active",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung zur Bekämpfung der Hochpathogenen Aviären Influenza (HPAI, Geflügelpest) bei Hausgeflügel - Geflügelhalter in Risikogebieten oder mit mehr als 5.000 Tieren_vom 21.10.2025_veröffentlicht am 21.10.2025",
+      "source_url": "https://www.kreis-vg.de/media/custom/3079_9437_1.PDF?1761051910",
+      "pdf_url": "https://www.kreis-vg.de/media/custom/3079_9437_1.PDF?1761051910"
+    },
+    {
+      "date": "2025-10-22",
+      "kreis_ars": "13075",
+      "kreis_name": "Vorpommern-Greifswald",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung zur Bekämpfung der Hochpathogenen Aviären Influenza (HPAI, Geflügelpest) bei Hausgeflügel - Ausbruch, Schutz- und Überwachungszone, Seuchenbekämpfungsmaßnahmen_vom 22.10.2025_veröffentlicht am 22.10.2025",
+      "source_url": "https://www.kreis-vg.de/media/custom/3079_9436_1.PDF?1761124649",
+      "pdf_url": "https://www.kreis-vg.de/media/custom/3079_9436_1.PDF?1761124649"
+    },
+    {
+      "date": "2025-10-23",
+      "kreis_ars": "12069",
+      "kreis_name": "Potsdam-Mittelmark",
+      "av_number": "51/095.0",
+      "effect": "active",
+      "title": "Tierseuchenallgemeinverfügung vom 23.10.2025 Anordnung zur Aufstallung des Geflügels",
+      "source_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2025/oktober/av-risikobasierte-aufstallung-2025.pdf",
+      "pdf_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2025/oktober/av-risikobasierte-aufstallung-2025.pdf"
+    },
+    {
+      "date": "2025-10-24",
+      "kreis_ars": "13075",
+      "kreis_name": "Vorpommern-Greifswald",
+      "av_number": "",
+      "effect": "active",
+      "title": "Erweiterung der Tierseuchenbehördlichen Allgemeinverfügung zur Bekämpfung der Hochpathogenen Aviären Influenza (HPAI, Geflügelpest) - Ausbruch, Schutz- und Überwachungszone, Seuchenbekämpfungsmaßnahmen_vom 24.10.2025_veröffentlicht am 24.10.2025",
+      "source_url": "https://www.kreis-vg.de/media/custom/3079_9451_1.PDF?1761319481",
+      "pdf_url": "https://www.kreis-vg.de/media/custom/3079_9451_1.PDF?1761319481"
     },
     {
       "date": "2025-10-27",
@@ -52,6 +122,16 @@
       "pdf_url": "https://cottbus.de/verfuegungen/tierseuchenallgemeinverfuegung-ueber-die-anordnung-von-massnahmen-zum-schutz.pdf"
     },
     {
+      "date": "2025-10-28",
+      "kreis_ars": "12069",
+      "kreis_name": "Potsdam-Mittelmark",
+      "av_number": "51/097.0",
+      "effect": "lifted",
+      "title": "Aufhebung der Tierseuchenallgemeinverfügung vom 28.10.2025",
+      "source_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2026/januar/aufhebung-aufstallung-pm-28-10-2025.pdf",
+      "pdf_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2026/januar/aufhebung-aufstallung-pm-28-10-2025.pdf"
+    },
+    {
       "date": "2025-11-03",
       "kreis_ars": "12071",
       "kreis_name": "Spree-Neiße",
@@ -70,6 +150,46 @@
       "title": "Tierseuchenbehördliche Allgemeinverfügung zum Schutz gegen die Geflügelpest - Bedingungen für die Durchführung von Geflügelausstellungen und Veranstaltungen anderer Art (...) vom 04.11.2025",
       "source_url": "https://www.landkreis-greiz.de/fileadmin/%C3%96ffentliche_Bekanntgaben/Allgemeinverfuegung_Gefluegelausstellungen.pdf",
       "pdf_url": ""
+    },
+    {
+      "date": "2025-11-05",
+      "kreis_ars": "13075",
+      "kreis_name": "Vorpommern-Greifswald",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung zur Bekämpfung der Hochpathogenen Aviären Influenza (HPAI, Geflügelpest) bei Hausgeflügel - Ausbruch, Schutz- und Überwachungszone, Seuchenbekämpfungsmaßnahmen_vom 05.11.2025_veröffentlicht am 05.11.2025",
+      "source_url": "https://www.kreis-vg.de/media/custom/3079_9527_1.PDF?1762353869",
+      "pdf_url": "https://www.kreis-vg.de/media/custom/3079_9527_1.PDF?1762353869"
+    },
+    {
+      "date": "2025-11-06",
+      "kreis_ars": "12066",
+      "kreis_name": "Oberspreewald-Lausitz",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "Aufhebung der Tierseuchenallgemeinverfügung zum Schutz vor der Einschleppung des Erregers der Geflügelpest (AI) in Hausgeflügelbestände vom 06.11.2025",
+      "source_url": "https://www.osl-online.de/bekanntmachung/88894/aufhebung-der-tierseuchenallgemeinverfuegung-zum-schutz-vor-der-einschleppung-des-erregers-der-gefluegelpest-ai-in-hausgefluegelbestaende-vom-06.11.2025",
+      "pdf_url": "https://daten.verwaltungsportal.de/dateien//publicizing/8/8/8/9/4/20251218_Aufhebung_TSAV_-_AI.pdf"
+    },
+    {
+      "date": "2025-11-07",
+      "kreis_ars": "13075",
+      "kreis_name": "Vorpommern-Greifswald",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "Ausbruch der Hochpathogenen Aviären Influenza (HPAI, Geflügelpest) bei Hausgeflügel - Hausgeflügelbestand Wusterhusen OT Gustebin_vom 07.11.2025_veröffentlicht am 07.11.2025",
+      "source_url": "https://www.kreis-vg.de/media/custom/3079_9543_1.PDF?1762508121",
+      "pdf_url": "https://www.kreis-vg.de/media/custom/3079_9543_1.PDF?1762508121"
+    },
+    {
+      "date": "2025-11-07",
+      "kreis_ars": "08317",
+      "kreis_name": "Ortenaukreis",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "Allgemeinverfügung Überwachungszone zur Geflügelpest",
+      "source_url": "https://www.ortenaukreis.de/output/download.php?fid=3406.6542.1..PDF",
+      "pdf_url": "https://www.ortenaukreis.de/output/download.php?fid=3406.6542.1..PDF"
     },
     {
       "date": "2025-11-12",
@@ -100,6 +220,106 @@
       "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 25/2.1 zur Änderung der tierseuchenrechtlichen Allgemeinverfügung Nr. 25/2",
       "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+25-2_1.html",
       "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+25-2_1.pdf"
+    },
+    {
+      "date": "2025-11-26",
+      "kreis_ars": "13075",
+      "kreis_name": "Vorpommern-Greifswald",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung zur Bekämpfung der Hochpathogenen Aviären Influenza (HPAI, Geflügelpest) bei Hausgeflügel - Überführung Schutzzone in Überwachungszone - Sassen-Trantow_vom 26.11.2025_veröffentlicht am 26.11.2025",
+      "source_url": "https://www.kreis-vg.de/media/custom/3079_9686_1.PDF?1764171661",
+      "pdf_url": "https://www.kreis-vg.de/media/custom/3079_9686_1.PDF?1764171661"
+    },
+    {
+      "date": "2025-11-26",
+      "kreis_ars": "13075",
+      "kreis_name": "Vorpommern-Greifswald",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung zur Bekämpfung der Hochpathogenen Aviären Influenza (HPAI, Geflügelpest) bei Hausgeflügel - Überführung Schutzzone in Überwachungszone - Heinrichswalde_vom 26.11.2025_veröffentlicht am 26.11.2025",
+      "source_url": "https://www.kreis-vg.de/media/custom/3079_9685_1.PDF?1764167070",
+      "pdf_url": "https://www.kreis-vg.de/media/custom/3079_9685_1.PDF?1764167070"
+    },
+    {
+      "date": "2025-11-26",
+      "kreis_ars": "13075",
+      "kreis_name": "Vorpommern-Greifswald",
+      "av_number": "",
+      "effect": "partial",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung zur Bekämpfung der Hochpathogenen Aviären Influenza (HPAI, Geflügelpest) bei Hausgeflügel - Überführung Schutzzone in Überwachungszone - Rothemühl_vom 26.11.2025_veröffentlicht am 26.11.2025",
+      "source_url": "https://www.kreis-vg.de/media/custom/3079_9684_1.PDF?1764166774",
+      "pdf_url": "https://www.kreis-vg.de/media/custom/3079_9684_1.PDF?1764166774"
+    },
+    {
+      "date": "2025-11-28",
+      "kreis_ars": "12069",
+      "kreis_name": "Potsdam-Mittelmark",
+      "av_number": "61/003.0",
+      "effect": "partial",
+      "title": "Aufhebung der Tierseuchenallgemeinverfügung vom 28.11.2025",
+      "source_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2026/januar/aufhebung-ueberwachungszone-28-11-2025.pdf",
+      "pdf_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2026/januar/aufhebung-ueberwachungszone-28-11-2025.pdf"
+    },
+    {
+      "date": "2025-12-05",
+      "kreis_ars": "12073",
+      "kreis_name": "Uckermark",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "© Shutterstock Uckerland: Aufhebung der Tierseuchenallgemeinverfügung zur Bekämpfung der Geflügelpest bei Geflügel im Landkreis Uckermark Datum: 05.12.2025 Die Tierseuchenallgemeinverfügung zur Bekämpfung der Geflügelpest bei Geflügel im Landkreis Uckermark (bekanntgegeben am 28.10.2025), die aufgrund des Auftretens der Geflügelpest bei ... Mehr",
+      "source_url": "https://www.uckermark.de/Service-Aktuelles/Aktuelle-Informationen/Aufhebung-der-Tierseuchenallgemeinverf%C3%BCgung-zur-Bek%C3%A4mpfung-der-Gefl%C3%BCgelpest-bei-Gefl%C3%BCgel-im-Landkreis-Uckermark-.php?object=tx,3615.5.1&ModID=7&FID=3615.10723.1&NavID=3615.12&kat=3615.3&sfkat=1&sfmonat=1&sfjahr=1",
+      "pdf_url": ""
+    },
+    {
+      "date": "2025-12-05",
+      "kreis_ars": "12073",
+      "kreis_name": "Uckermark",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "© Shutterstock Gemarkung Lychen: Aufhebung der Tierseuchenallgemeinverfügung zur Bekämpfung der Geflügelpest Datum: 05.12.2025 Die Tierseuchenallgemeinverfügung zur Bekämpfung der Geflügelpest (bekanntgegeben am 06.11.2025), die aufgrund des Auftretens der Geflügelpest bei Hausgeflügel in der Gemarkung Lychen ... Mehr",
+      "source_url": "https://www.uckermark.de/Service-Aktuelles/Aktuelle-Informationen/Gemarkung-Lychen-Aufhebung-der-Tierseuchenallgemeinverf%C3%BCgung-zur-Bek%C3%A4mpfung-der-Gefl%C3%BCgelpest.php?object=tx,3615.5.1&ModID=7&FID=3615.10724.1&NavID=3615.12&kat=3615.3&sfkat=1&sfmonat=1&sfjahr=1",
+      "pdf_url": ""
+    },
+    {
+      "date": "2025-12-12",
+      "kreis_ars": "12073",
+      "kreis_name": "Uckermark",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "© Shutterstock Aufhebung der Tierseuchenallgemeinverfügung »Anordnung der Aufstallung von Geflügel zum Schutz gegen die Geflügelpest« Datum: 12.12.2025 Die Tierseuchenallgemeinverfügung zur Bekämpfung der Geflügelpest (Bekanntmachung vom 02.11.2025), die im Landkreis Uckermark u. a. aufgrund des Auftretens der Geflügelpest im Wildvogelbestand ... Mehr",
+      "source_url": "https://www.uckermark.de/Service-Aktuelles/Aktuelle-Informationen/Aufhebung-der-Tierseuchenallgemeinverf%C3%BCgung-Anordnung-der-Aufstallung-von-Gefl%C3%BCgel-zum-Schutz-gegen-die-Gefl%C3%BCgelpest-.php?object=tx,3615.5.1&ModID=7&FID=3615.10742.1&NavID=3615.12&kat=3615.3&sfkat=1&sfmonat=1&sfjahr=1",
+      "pdf_url": "/output/download.php?fid=3615.6973.1.PDF"
+    },
+    {
+      "date": "2025-12-16",
+      "kreis_ars": "12069",
+      "kreis_name": "Potsdam-Mittelmark",
+      "av_number": "61/005.0",
+      "effect": "unchanged",
+      "title": "Aufhebung der Tierseuchenallgemeinverfügung vom 16.12.2025",
+      "source_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2026/januar/aufhebung-ueberwachungszone-17-01-2026.pdf",
+      "pdf_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2026/januar/aufhebung-ueberwachungszone-17-01-2026.pdf"
+    },
+    {
+      "date": "2025-12-16",
+      "kreis_ars": "12069",
+      "kreis_name": "Potsdam-Mittelmark",
+      "av_number": "51/117.0",
+      "effect": "unclear",
+      "title": "Tierseuchenallgemeinverfügung zum Schutz gegen die Geflügelpest bei Nutzgeflügel vom 16.12.2025",
+      "source_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2025/november/01_AV_Schutz_und_%C3%BCberwachungszone_P%C3%A4wesin.pdf",
+      "pdf_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2025/november/01_AV_Schutz_und_%C3%BCberwachungszone_P%C3%A4wesin.pdf"
+    },
+    {
+      "date": "2025-12-18",
+      "kreis_ars": "12069",
+      "kreis_name": "Potsdam-Mittelmark",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Tierseuchenallgemeinverfügung zum Schutz gegen die Geflügelpest bei Nutzgeflügel vom 18.12.2025",
+      "source_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2025/Allgemeinvfg_19.12.2025.pdf",
+      "pdf_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2025/Allgemeinvfg_19.12.2025.pdf"
     },
     {
       "date": "2025-12-22",
