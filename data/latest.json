@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T15:49:59.821+01:00",
-  "last_run_status": "ok",
+  "generated_at": "2026-12-28T05:49:58.713+01:00",
+  "last_run_status": "error",
   "kreise": {
     "10041": {
       "name": "Regionalverband Saarbrücken",
@@ -224,6 +224,7 @@
       "name": "Bautzen",
       "bundesland": "sn",
       "state": "active",
+      "partial": true,
       "source_portal_url": "https://www.landkreis-bautzen.de",
       "av_number": "10/2026",
       "state_since": "2026-12-23",
@@ -284,6 +285,7 @@
       "name": "Magdeburg",
       "bundesland": "st",
       "state": "unknown",
+      "partial": true,
       "source_portal_url": "https://www.magdeburg.de"
     },
     "15081": {
@@ -1554,6 +1556,7 @@
       "name": "Emsland",
       "bundesland": "ni",
       "state": "active",
+      "partial": true,
       "state_since": "2026-12-07",
       "effective_from": "2026-12-07",
       "scope_note": "Allgemeinverfügung des Landkreises Emsland: sofortige Aufstallungspflicht für sämtliches Geflügel (Hühner, Truthühner, Perlhühner, Rebhühner, Fasane, Laufvögel, Wachteln, Enten, Gänse) in Haltungen mit mehr als 50 Tieren im gesamten Landkreis; Ausnahmen für Haltungen bis 50 Tiere. Zusätzlich Überwachungszone um die Samtgemeinde Emlichheim, die Teilbereiche der Gemeinde Twist umfasst – dort Teilausstallungsverbot, Transportbeschränkungen für Geflügel/Eier und verschärfte Hygiene-/Biosicherheitsmaßnahmen; Aufhebung frühestens nach 30 Tagen. Stallpflicht gilt bis auf Weiteres.",
