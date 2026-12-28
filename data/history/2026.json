@@ -2,6 +2,26 @@
   "jahr": 2026,
   "events": [
     {
+      "date": "2026-01-05",
+      "kreis_ars": "05562",
+      "kreis_name": "Recklinghausen",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "Aktuelle Informationen zur Geflügelpest",
+      "source_url": "https://www.presse-service.de/data.aspx/static/1206160.html",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-01-05",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "1/2026",
+      "effect": "unchanged",
+      "title": "Amtsblatt Nr. 1 / 2026 vom 05.01.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1539&page=40",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg25tg4jpmrxwg8lnmvxh37zpg26tmnzwg3ydgmjA/amtsblatt_001_2026-01-05.pdf"
+    },
+    {
       "date": "2026-01-06",
       "kreis_ars": "12071",
       "kreis_name": "Spree-Neiße",
@@ -32,6 +52,46 @@
       "pdf_url": "/media/full/32917/Allgemeinverfuegung-ueber-den-Vollzug-besonderer-Massnahmen-zur-Verhinderung-eine-Verbreitung-der-Windpocken-nach-28-Abs-1-Satz-1-34-Abs-1-Satz-1-und-2-IfSG-DRK-Kindergarten-Holzhaus-und-Staatl-Grundschule-Nobitz.pdf"
     },
     {
+      "date": "2026-01-09",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "Geflügelpest: überwachungszonen im Landkreis Cloppenburg aufgehoben",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1550&page=39",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-01-09",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "2/2026",
+      "effect": "unchanged",
+      "title": "Amtsblatt Nr. 3 / 2026 vom 09.01.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1549&page=39",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg25t34jpmrxwg8lnmvxh37zpg26tmnzzgA6dcmbv/amtsblatt_003_2026-01-09.pdf"
+    },
+    {
+      "date": "2026-01-12",
+      "kreis_ars": "14625",
+      "kreis_name": "Bautzen",
+      "av_number": "26/00151",
+      "effect": "active",
+      "title": "Geflügelpest: Tierseuchenverhütungs- und Bekämpfungsmaßnahmen Aviäre Influenza - Aufstallungsanordnung vom 12.01.2026 pdf | 0,20 MB",
+      "source_url": "https://www.landkreis-bautzen.de/download/Lebensmittelueberwachungsamt/260112_Aufstallungs_AO.pdf",
+      "pdf_url": "https://www.landkreis-bautzen.de/download/Lebensmittelueberwachungsamt/260112_Aufstallungs_AO.pdf"
+    },
+    {
+      "date": "2026-01-12",
+      "kreis_ars": "14625",
+      "kreis_name": "Bautzen",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "Geflügelpest: Tierseuchenverhütungs- und Bekämpfungsmaßnahmen Aviäre Influenza - Veranstaltungsverbot vom 12.01.2026 pdf | 0,19 MB",
+      "source_url": "https://www.landkreis-bautzen.de/download/Lebensmittelueberwachungsamt/260112_VeranstaltungsAO.pdf",
+      "pdf_url": "https://www.landkreis-bautzen.de/download/Lebensmittelueberwachungsamt/260112_VeranstaltungsAO.pdf"
+    },
+    {
       "date": "2026-01-15",
       "kreis_ars": "01056",
       "kreis_name": "Pinneberg",
@@ -40,6 +100,36 @@
       "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 26/1 zur Teilaufhebung der tierseuchenrechtlichen Allgemeinverfügung Nr. 25/1",
       "source_url": "https://www.kreis-pinneberg.de/Ver%C3%B6ffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverf%C3%BCgung+26-1.html",
       "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-1.pdf"
+    },
+    {
+      "date": "2026-01-15",
+      "kreis_ars": "03159",
+      "kreis_name": "Göttingen",
+      "av_number": "1/2026",
+      "effect": "active",
+      "title": "Vogelgrippe/Geflügelpest nachgewiesen – Landkreis Göttingen erlässt Allgemeinverfügung",
+      "source_url": "https://www.landkreisgoettingen.de/Aktuelles/Mitteilungen/Vogelgrippe-Gefl%C3%BCgelpest-nachgewiesen-Landkreis-G%C3%B6ttingen-erl%C3%A4sst-Allgemeinverf%C3%BCgung.php?object=tx,4093.5.1&ModID=7&FID=4093.11887.1&NavID=4093.12&kat=4093.3%2C4093.256%2C4093.608",
+      "pdf_url": "/media/custom/4093_10625_1.PDF?1765961959"
+    },
+    {
+      "date": "2026-01-15",
+      "kreis_ars": "03155",
+      "kreis_name": "Northeim",
+      "av_number": "",
+      "effect": "active",
+      "title": "Landkreis Northeim von Geflügelpest-Maßnahmen betroffen",
+      "source_url": "https://www.landkreis-northeim.de/portal/meldungen/landkreis-northeim-von-gefluegelpest-massnahmen-betroffen-900009138-23900.html?rubrik=900000022",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-01-16",
+      "kreis_ars": "16061",
+      "kreis_name": "Eichsfeld",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Geflügelpest: Überwachungszone betrifft Ortsteil Böseckendorf",
+      "source_url": "https://www.kreis-eic.de/aktuelles/aktuelle-meldungen/aktuelle-meldungen-details/AM-26-3",
+      "pdf_url": ""
     },
     {
       "date": "2026-01-20",
@@ -52,6 +142,36 @@
       "pdf_url": "https://wetteraukreis.de/fileadmin/1_Aktuelles/amtsblatt/2026/Allgemeinverfuegung_Gefluegelpest_-_Anordnung_Sperr-_und_UEberwachungszone.pdf"
     },
     {
+      "date": "2026-01-22",
+      "kreis_ars": "03257",
+      "kreis_name": "Schaumburg",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Bekanntmachung zur Aufhebung der Allgemeinverfügung",
+      "source_url": "https://www.schaumburg.de/Aktuelles/Meldungen/Bekanntmachung-zur-Aufhebung-der-Allgemeinverf%C3%BCgung.php?object=&ModID=7&FID=3020.33697.1&NavID=3020.72",
+      "pdf_url": "/media/custom/3020_4786_1.PDF?1769088815"
+    },
+    {
+      "date": "2026-01-22",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest-Ausbruch in einem Entenbetrieb in der Gemeinde Essen",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1562&page=37",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-01-22",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "3/2026",
+      "effect": "unchanged",
+      "title": "Amtsblatt Nr. 9 / 2026 vom 22.01.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1564&page=37",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg25tmnbpmrxwg8lnmvxh37zpg26tm4jqh26d4nzv/amtsblatt_009_2026-01-22.pdf"
+    },
+    {
       "date": "2026-01-23",
       "kreis_ars": "12069",
       "kreis_name": "Potsdam-Mittelmark",
@@ -60,6 +180,66 @@
       "title": "23.01.2026: Aufhebung der Tierseuchenallgemeinverfügung vom 18.12.2025",
       "source_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2026/24%2001%2024%20Aufhebung%20%C3%9Cberwachungszone.pdf",
       "pdf_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2026/24%2001%2024%20Aufhebung%20%C3%9Cberwachungszone.pdf"
+    },
+    {
+      "date": "2026-01-23",
+      "kreis_ars": "03454",
+      "kreis_name": "Emsland",
+      "av_number": "5",
+      "effect": "unchanged",
+      "title": "23.01.2026 Landkreis Emsland gilt als frei von Geflügelpest Allgemeinverfügung Nr. 5 hebt Überwachungszone ab Samstag auf Meldung lesen",
+      "source_url": "https://emsland.de/de/aktuelles/meldungen/pressemitteilungen/landkreis-emsland-gilt-als-frei-von-gefluegelpest.php",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-01-23",
+      "kreis_ars": "03459",
+      "kreis_name": "Osnabrück (Landkreis)",
+      "av_number": "03/2026",
+      "effect": "active",
+      "title": "Geflügelpest im Landkreis Cloppenburg: Schutz- und Überwachungszone in der Samtgemeinde Artland",
+      "source_url": "https://www.landkreis-osnabrueck.de/presse/pressestelle/pressemeldungen/64893-gefluegelpest-im-landkreis-cloppenburg-schutz-und",
+      "pdf_url": "https://www.landkreis-osnabrueck.de/system/files?file=2026-01/2026-01-22-allgemeinverfuegung-nr-03-2026-ai-ausbruch-in-clp.pdf"
+    },
+    {
+      "date": "2026-01-27",
+      "kreis_ars": "03155",
+      "kreis_name": "Northeim",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "Schutz vor Geflügelpest: Wildvogelkontakt vermeiden",
+      "source_url": "https://www.landkreis-northeim.de/portal/meldungen/schutz-vor-gefluegelpest-wildvogelkontakt-vermeiden-900009160-23900.html?rubrik=900000022",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-01-28",
+      "kreis_ars": "14627",
+      "kreis_name": "Meißen",
+      "av_number": "1/2026",
+      "effect": "unchanged",
+      "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 1/2026 zum Schutz gegen die Geflügelpest (Aviäre Influenza, AI) - Aufhebung der Schutz- und Überwachungszone",
+      "source_url": "https://www.kreis-meissen.de/loadDocument.phtml?FID=3697.3698.1&Ext=PDF",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-01-28",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "4/2026",
+      "effect": "unchanged",
+      "title": "Amtsblatt Nr. 12 / 2026 vom 28.01.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1570&page=37",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg25t4mbpmrxwg8lnmvxh37zpg26tm4jwg2yt4nzA/amtsblatt_012_2026-01-28.pdf"
+    },
+    {
+      "date": "2026-01-29",
+      "kreis_ars": "03459",
+      "kreis_name": "Osnabrück (Landkreis)",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Geflügelpest mit Sperrzone in der Samtgemeinde Artland, Ankum, Gehrde und Bersenbrück",
+      "source_url": "https://www.landkreis-osnabrueck.de/presse/pressestelle/pressemeldungen/64910-gefluegelpest-mit-sperrzone-der-samtgemeinde-artland",
+      "pdf_url": ""
     },
     {
       "date": "2026-01-30",
@@ -72,6 +252,56 @@
       "pdf_url": "/media/full/32917/Allgemeinverfuegung-ueber-den-Vollzug-besonderer-Massnahmen-zur-Verhinderung-eine-Verbreitung-der-Windpocken-nach-28-Abs-1-Satz-1-34-Abs-1-Satz-1-und-2-IfSG-DRK-Kindergarten-Holzhaus-und-Staatl-Grundschule-Nobitz.pdf"
     },
     {
+      "date": "2026-02-02",
+      "kreis_ars": "15003",
+      "kreis_name": "Magdeburg",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "Stallpflicht für Geflügel in Magdeburg wird aufgehoben",
+      "source_url": "https://www.magdeburg.de/B%C3%BCrger-Stadt/Aktuelles-Presse/Pressemeldungen/index.php?NavID=698.1153.1&object=tx,698.50888.1&La=&&oNavID=698.1153.1",
+      "pdf_url": "/media/custom/37_6477_1.PDF?1797946434"
+    },
+    {
+      "date": "2026-02-02",
+      "kreis_ars": "15003",
+      "kreis_name": "Magdeburg",
+      "av_number": "",
+      "effect": "partial",
+      "title": "Amtsblatt 03/2026",
+      "source_url": "https://www.magdeburg.de/B%C3%BCrger-Stadt/Aktuelles-Presse/Pressemeldungen/index.php?NavID=698.1153.1&object=tx,698.50874.1&La=&&oNavID=698.1153.1",
+      "pdf_url": "/media/custom/37_6477_1.PDF?1797946434"
+    },
+    {
+      "date": "2026-02-02",
+      "kreis_ars": "14625",
+      "kreis_name": "Bautzen",
+      "av_number": "03/2026",
+      "effect": "partial",
+      "title": "Geflügelpest: Tierseuchenrechtliche Allgemeinverfügung zum Schutz gegen die Geflügelpest vom 02.02.2026 pdf | 0,18 MB",
+      "source_url": "https://www.landkreis-bautzen.de/download/Lebensmittelueberwachungsamt/2026-02-04_Aufhebung_der_Tierschutzrechtlichen_Allgemeinverfuegung_vom19122025.pdf",
+      "pdf_url": "https://www.landkreis-bautzen.de/download/Lebensmittelueberwachungsamt/2026-02-04_Aufhebung_der_Tierschutzrechtlichen_Allgemeinverfuegung_vom19122025.pdf"
+    },
+    {
+      "date": "2026-02-08",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest-Ausbruch in einem Hühnerbetrieb in der Gemeinde Barßel",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1589&page=35",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-02-08",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "5/2026",
+      "effect": "unclear",
+      "title": "Amtsblatt Nr. 15 / 2026 vom 08.02.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1588&page=35",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg25tq4bpmrxwg8lnmvxh37zpg26t4mbvg76d34bs/amtsblatt_015_2026-02-08.pdf"
+    },
+    {
       "date": "2026-02-10",
       "kreis_ars": "06440",
       "kreis_name": "Wetteraukreis",
@@ -80,6 +310,56 @@
       "title": "Änderungsverfügung zur Allgemeinverfügung - Überführung der Schutz- in die Überwachungszone Veröffentlicht am: 10.02.2026 | 82 KB | PDF",
       "source_url": "https://wetteraukreis.de/fileadmin/1_Aktuelles/amtsblatt/2026/AEnderungsverfuegung_zur_Allgemeinverfuegung_vom_20.01.2026_UEbergang_Schutz-_in_die_UEberwachungszone.pdf",
       "pdf_url": "https://wetteraukreis.de/fileadmin/1_Aktuelles/amtsblatt/2026/AEnderungsverfuegung_zur_Allgemeinverfuegung_vom_20.01.2026_UEbergang_Schutz-_in_die_UEberwachungszone.pdf"
+    },
+    {
+      "date": "2026-02-12",
+      "kreis_ars": "03159",
+      "kreis_name": "Göttingen",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "Vogelgrippe/Geflügelpest: Landkreis Göttingen hebt Allgemeinverfügung auf",
+      "source_url": "https://www.landkreisgoettingen.de/Aktuelles/Mitteilungen/Vogelgrippe-Gefl%C3%BCgelpest-Landkreis-G%C3%B6ttingen-hebt-Allgemeinverf%C3%BCgung-auf.php?object=tx,4093.5.1&ModID=7&FID=4093.11922.1&NavID=4093.12&kat=4093.3%2C4093.256%2C4093.608",
+      "pdf_url": "/media/custom/4093_10625_1.PDF?1765961959"
+    },
+    {
+      "date": "2026-02-12",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "6/2026",
+      "effect": "lifted",
+      "title": "Amtsblatt Nr. 18 / 2026 vom 12.02.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1593&page=35",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg25tsmzpmrxwg8lnmvxh37zpg26t4mbyh16dgnjr/amtsblatt_018_2026-02-12.pdf"
+    },
+    {
+      "date": "2026-02-12",
+      "kreis_ars": "16061",
+      "kreis_name": "Eichsfeld",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "Aufhebung von Schutzmaßnahmen zur Bekämpfung der Geflügelpest",
+      "source_url": "https://www.kreis-eic.de/aktuelles/aktuelle-meldungen/aktuelle-meldungen-details/am-26-17",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-02-13",
+      "kreis_ars": "03155",
+      "kreis_name": "Northeim",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "Geflügelpest: Überwachungszone im Landkreis Northeim aufgehoben",
+      "source_url": "https://www.landkreis-northeim.de/portal/meldungen/gefluegelpest-ueberwachungszone-im-landkreis-northeim-aufgehoben-900009209-23900.html?rubrik=900000022",
+      "pdf_url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00000891/Merkblatt-AI_2016-11-25.pdf"
+    },
+    {
+      "date": "2026-02-17",
+      "kreis_ars": "03454",
+      "kreis_name": "Emsland",
+      "av_number": "",
+      "effect": "active",
+      "title": "17.02.2026 Überwachungszone ragt ins Emsland hinein Geflügelpest in Niederlanden – Teile der Gemeinde Rhede betroffen Meldung lesen",
+      "source_url": "https://emsland.de/de/aktuelles/meldungen/pressemitteilungen/ueberwachungszone-ragt-ins-emsland-hinein.php",
+      "pdf_url": ""
     },
     {
       "date": "2026-02-19",
@@ -92,6 +372,86 @@
       "pdf_url": "https://wetteraukreis.de/fileadmin/1_Aktuelles/amtsblatt/2026/Aufhebung_UEberwachungszone_AV_Biosicherheitsmassnahme_Aufstallung.pdf"
     },
     {
+      "date": "2026-02-21",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "7/2026",
+      "effect": "unchanged",
+      "title": "Amtsblatt Nr. 21 / 2026 vom 21.02.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1607&page=33",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg26d1nzpmrxwg8lnmvxh37zpg26t4mjwg76tsmzs/amtsblatt_021_2026-02-21.pdf"
+    },
+    {
+      "date": "2026-02-23",
+      "kreis_ars": "03459",
+      "kreis_name": "Osnabrück (Landkreis)",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Verdacht des Geflügelpestausbruchs im Zoo Osnabrück amtlich festgestellt",
+      "source_url": "https://www.landkreis-osnabrueck.de/presse/pressestelle/pressemeldungen/65167-verdacht-des-gefluegelpestausbruchs-im-zoo-osnabrueck",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-02-25",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "8/2026",
+      "effect": "unclear",
+      "title": "Amtsblatt Nr. 23 / 2026 vom 25.02.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1611&page=33",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg26dcmjpmrxwg8lnmvxh37zpg26t4mrqgmytgnzs/amtsblatt_023_2026-02-25.pdf"
+    },
+    {
+      "date": "2026-02-26",
+      "kreis_ars": "14627",
+      "kreis_name": "Meißen",
+      "av_number": "2/2026",
+      "effect": "lifted",
+      "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 2/2026 zum Schutz gegen die Geflügelpest (Aviäre Influenza, AI) - Aufhebung des Aufstallungsgebots und des Ausstellungsverbots im Landkreis Meißen",
+      "source_url": "https://www.kreis-meissen.de/loadDocument.phtml?FID=3697.3768.1&Ext=PDF",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-02-26",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest-Ausbruch in einem Putenbetrieb in der Gemeinde Emstek",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1612&page=33",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-02-28",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "9/2026",
+      "effect": "unclear",
+      "title": "Amtsblatt Nr. 25 / 2026 vom 28.02.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1615&page=32",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg26dcnjpmrxwg8lnmvxh37zpg26t4mrtg15tsmzw/amtsblatt_025_2026-02-28.pdf"
+    },
+    {
+      "date": "2026-03-01",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "10/2026",
+      "effect": "lifted",
+      "title": "Amtsblatt Nr. 26 / 2026 vom 01.03.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1616&page=32",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg26dcnrpmrxwg8lnmvxh37zpg26t4mrth2ztsmjt/amtsblatt_026_2026-03-01.pdf"
+    },
+    {
+      "date": "2026-03-02",
+      "kreis_ars": "03457",
+      "kreis_name": "Leer",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Ausbruch der Geflügelpest im Landkreis Leer am 2. März 2026",
+      "source_url": "https://www.landkreis-leer.de/Aktuelles/Presse-Medien/Meldungen/Ausbruch-der-Gefl%C3%BCgelpest-im-Landkreis-Leer-am-2-M%C3%A4rz-2026.php?object=tx,3399.5.1&ModID=7&FID=3399.30850.1&NavID=3399.12&kat=3399.170&call=suche&startkat=3399.170",
+      "pdf_url": ""
+    },
+    {
       "date": "2026-03-04",
       "kreis_ars": "16077",
       "kreis_name": "Altenburger Land",
@@ -100,6 +460,16 @@
       "title": "Tierseuchenbehördliche Allgemeinverfügung zum Schutz gegen die Geflügelpest bei Geflügel und gehaltenen Vögeln ‒ Änderung und Aufhebung",
       "source_url": "https://www.altenburgerland.de/de/oeffentliche-bekanntmachungen/allgemeinverfuegungen",
       "pdf_url": "/media/full/32917/Allgemeinverfuegung-ueber-den-Vollzug-besonderer-Massnahmen-zur-Verhinderung-eine-Verbreitung-der-Windpocken-nach-28-Abs-1-Satz-1-34-Abs-1-Satz-1-und-2-IfSG-DRK-Kindergarten-Holzhaus-und-Staatl-Grundschule-Nobitz.pdf"
+    },
+    {
+      "date": "2026-03-06",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "11/2026",
+      "effect": "lifted",
+      "title": "Amtsblatt Nr. 29 /2026 vom 06.03.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1629&page=31",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg26d24jpmrxwg8lnmvxh37zpg26t4mrxh25tsmrr/amtsblatt_029_2026-03-06.pdf"
     },
     {
       "date": "2026-03-10",
@@ -112,6 +482,16 @@
       "pdf_url": "/output/download.php?fid=3615.7321.1.PDF"
     },
     {
+      "date": "2026-03-10",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "12/2026",
+      "effect": "unchanged",
+      "title": "Amtsblatt Nr. 30 /2026 vom 10.03.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1631&page=31",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg26dgmjpmrxwg8lnmvxh37zpg26t4mzrgq7dsnrv/amtsblatt_030_2026-03-10.pdf"
+    },
+    {
       "date": "2026-03-13",
       "kreis_ars": "03352",
       "kreis_name": "Cuxhaven",
@@ -120,6 +500,16 @@
       "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 01/2026 CUX zur Aufhebung der Anordnung der Aufstallung von Geflügel zum Schutz gegen die Aviäre Influenza (Geflügelpest) »",
       "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-01-2026-CUX-zur-Aufhebung-der-Anordnung-der-Aufstallung-von-Gefl%C3%BCgel-zum-Schutz-gegen-die-Avi%C3%A4re-Influenza-Gefl%C3%BCgelpest-.php?object=tx,2736.6&ModID=7&FID=3189.7501.1&NavID=3189.71",
       "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479"
+    },
+    {
+      "date": "2026-03-13",
+      "kreis_ars": "03454",
+      "kreis_name": "Emsland",
+      "av_number": "",
+      "effect": "partial",
+      "title": "13.03.2026 Aufstallpflicht endet im Landkreis Emsland Überwachungszone in Bereichen der Gemeinde Rhede bildet Ausnahme Meldung lesen",
+      "source_url": "https://emsland.de/de/aktuelles/meldungen/pressemitteilungen/aufstallpflicht-endet-im-landkreis-emsland.php",
+      "pdf_url": ""
     },
     {
       "date": "2026-03-17",
@@ -132,6 +522,26 @@
       "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-2.pdf"
     },
     {
+      "date": "2026-03-17",
+      "kreis_ars": "03454",
+      "kreis_name": "Emsland",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "17.03.2026 Keine Restriktionszonen mehr im Landkreis Emsland Allgemeinverfügung für Bereich der Gemeinde Rhede läuft am Donnerstag aus Meldung lesen",
+      "source_url": "https://emsland.de/de/aktuelles/meldungen/pressemitteilungen/keine-restriktionszonen-mehr-im-landkreis-emsland.php",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-03-19",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "13/2026",
+      "effect": "partial",
+      "title": "Amtsblatt Nr. 33 /2026 vom 19.03.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1639&page=30",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg26dg4jpmrxwg8lnmvxh37zpg26t4mzzg37ts4bA/amtsblatt_033_2026-03-19.pdf"
+    },
+    {
       "date": "2026-03-24",
       "kreis_ars": "16077",
       "kreis_name": "Altenburger Land",
@@ -140,6 +550,16 @@
       "title": "Notbekanntgabe: Bekämpfung der Geflügelpest ‒ Anordnung von Maßnahmen zum Schutz vor Geflügelpest",
       "source_url": "https://www.altenburgerland.de/de/oeffentliche-bekanntmachungen/allgemeinverfuegungen",
       "pdf_url": "/media/full/32917/Allgemeinverfuegung-ueber-den-Vollzug-besonderer-Massnahmen-zur-Verhinderung-eine-Verbreitung-der-Windpocken-nach-28-Abs-1-Satz-1-34-Abs-1-Satz-1-und-2-IfSG-DRK-Kindergarten-Holzhaus-und-Staatl-Grundschule-Nobitz.pdf"
+    },
+    {
+      "date": "2026-03-28",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "14/2026",
+      "effect": "lifted",
+      "title": "Amtsblatt Nr. 34 /2026 vom 28.03.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1649&page=29",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg26d34jpmrxwg8lnmvxh37zpg26t4nbxg2zt3mbz/amtsblatt_34_2026-03-28.pdf"
     },
     {
       "date": "2026-03-31",
@@ -152,6 +572,26 @@
       "pdf_url": "https://www.kreis-pinneberg.de/Veröffentlichungen/Bekanntmachungen/Tierseuchenrechtliche+Allgemeinverfügung+26-3.pdf"
     },
     {
+      "date": "2026-03-31",
+      "kreis_ars": "03257",
+      "kreis_name": "Schaumburg",
+      "av_number": "3/2026",
+      "effect": "lifted",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 3/2026 zum Schutz gegen die Geflügelpest bei Nutzgeflügel",
+      "source_url": "https://www.schaumburg.de/Aktuelles/Meldungen/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-1-2026-zum-Schutz-gegen-die-Gefl%C3%BCgelpest-bei-Nutzgefl%C3%BCgel.php?object=&ModID=7&FID=3020.33758.1&NavID=3020.72",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-04-03",
+      "kreis_ars": "03457",
+      "kreis_name": "Leer",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "Geflügelpest: Aufhebung der Überwachungszone",
+      "source_url": "https://www.landkreis-leer.de/Aktuelles/Presse-Medien/Meldungen/Gefl%C3%BCgelpest-Aufhebung-der-%C3%9Cberwachungszone.php?object=tx,3399.5.1&ModID=7&FID=3399.30962.1&NavID=3399.12&kat=3399.170&call=suche&startkat=3399.170",
+      "pdf_url": ""
+    },
+    {
       "date": "2026-04-09",
       "kreis_ars": "12069",
       "kreis_name": "Potsdam-Mittelmark",
@@ -160,6 +600,46 @@
       "title": "09.04.2026: Aufhebung der Tierseuchenallgemeinverfügung vom 03.02.2026",
       "source_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2026/april/2026-04-09-aufhebung-ueberwachungszone.pdf",
       "pdf_url": "https://www.potsdam-mittelmark.de/files/images/aktuelles-veranstaltungen/bekanntmachungen/amtlich/2026/april/2026-04-09-aufhebung-ueberwachungszone.pdf"
+    },
+    {
+      "date": "2026-04-10",
+      "kreis_ars": "03457",
+      "kreis_name": "Leer",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "Geflügelpest: Landkreis Leer hebt Aufstallpflicht zum 11. April auf",
+      "source_url": "https://www.landkreis-leer.de/Aktuelles/Presse-Medien/Meldungen/Gefl%C3%BCgelpest-Landkreis-Leer-hebt-Aufstallpflicht-zum-11-April-auf.php?object=tx,3399.5.1&ModID=7&FID=3399.30974.1&NavID=3399.12&kat=3399.170&call=suche&startkat=3399.170",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-04-10",
+      "kreis_ars": "03457",
+      "kreis_name": "Leer",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "Aufruf zur Impfung von Hühnern und Puten gegen Newcastle-Disease",
+      "source_url": "https://www.landkreis-leer.de/Aktuelles/Presse-Medien/Meldungen/Aufruf-zur-Impfung-von-H%C3%BChnern-und-Puten-gegen-Newcastle-Disease.php?object=tx,3399.5.1&ModID=7&FID=3399.30975.1&NavID=3399.12&kat=3399.170&call=suche&startkat=3399.170",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-04-14",
+      "kreis_ars": "01062",
+      "kreis_name": "Stormarn",
+      "av_number": "1/2026",
+      "effect": "lifted",
+      "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 1/2026 über die Aufhebung der Tierseuchenrechtlichen Allgemeinverfügung Nr. 4/2025 über die Anordnung der Aufstallung von Geflügel sowie in Gefangenschaft gehaltener Vögel und über das Verbot der Durchführung von Ausstellungen von Geflügel sowie in Gefangenschaft gehaltener Vögel zum Schutz gegen die hochpathogene aviäre Influenza (HPAI, auch: „Geflügelpest\") im Kreis Stormarn",
+      "source_url": "https://www.kreis-stormarn.de/files/aktuelles/bekanntmachungen/2026/TierseuchenrechtlicheAllgemeinverfügung012026.pdf",
+      "pdf_url": "https://www.kreis-stormarn.de/files/aktuelles/bekanntmachungen/2026/TierseuchenrechtlicheAllgemeinverfügung012026.pdf"
+    },
+    {
+      "date": "2026-04-14",
+      "kreis_ars": "14625",
+      "kreis_name": "Bautzen",
+      "av_number": "06/2026",
+      "effect": "partial",
+      "title": "Geflügelpest: Tierseuchenrechtliche Allgemeinverfügung zur Aufhebung der vorbeugenden Maßnahmen vom 14.04.2026 pdf | 0,15 MB",
+      "source_url": "https://www.landkreis-bautzen.de/download/Lebensmittelueberwachungsamt/06_2026_Barrierefreie_Allgemeinverfuegung_Gefluegelpest.pdf",
+      "pdf_url": "https://www.landkreis-bautzen.de/download/Lebensmittelueberwachungsamt/06_2026_Barrierefreie_Allgemeinverfuegung_Gefluegelpest.pdf"
     },
     {
       "date": "2026-04-15",
@@ -232,6 +712,46 @@
       "pdf_url": ""
     },
     {
+      "date": "2026-06-04",
+      "kreis_ars": "15003",
+      "kreis_name": "Magdeburg",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "Allgemeinverfügung zum Schutz vor der Vogelgrippe vollständig aufgehoben",
+      "source_url": "https://www.magdeburg.de/B%C3%BCrger-Stadt/Aktuelles-Presse/Pressemeldungen/index.php?NavID=698.1153.1&object=tx,698.53209.1&La=&&oNavID=698.1153.1",
+      "pdf_url": "/media/custom/37_6477_1.PDF?1797946434"
+    },
+    {
+      "date": "2026-06-05",
+      "kreis_ars": "15003",
+      "kreis_name": "Magdeburg",
+      "av_number": "",
+      "effect": "lifted",
+      "title": "Amtsblatt 12/2026",
+      "source_url": "https://www.magdeburg.de/B%C3%BCrger-Stadt/Aktuelles-Presse/Pressemeldungen/index.php?NavID=698.1153.1&object=tx,698.53197.1&La=&&oNavID=698.1153.1",
+      "pdf_url": "/media/custom/37_6477_1.PDF?1797946434"
+    },
+    {
+      "date": "2026-10-27",
+      "kreis_ars": "01062",
+      "kreis_name": "Stormarn",
+      "av_number": "2/2026",
+      "effect": "active",
+      "title": "Tierseuchenrechtliche Allgemeinverfügung Nr. 2/2026 über die Einrichtung einer Überwachungszone in der Gemeinde Travenbrück und ent-sprechende Maßnahmen zur Bekämpfung der hochpathogenen Aviären Influenza (HPAI, auch: Geflügelpest)",
+      "source_url": "https://www.kreis-stormarn.de/files/aktuelles/bekanntmachungen/2026/Tierseuchenrechtliche%20Allgemeinverfügung Nr2_2026.pdf",
+      "pdf_url": "https://www.kreis-stormarn.de/files/aktuelles/bekanntmachungen/2026/Tierseuchenrechtliche%20Allgemeinverfügung Nr2_2026.pdf"
+    },
+    {
+      "date": "2026-11-04",
+      "kreis_ars": "01061",
+      "kreis_name": "Steinburg",
+      "av_number": "06/2026",
+      "effect": "active",
+      "title": "Nr. 106/2026 vom 04.11.2026",
+      "source_url": "https://www.steinburg.de/fileadmin/download/buerger-service/bekanntmachungen-stellenangebote/amtliche-bekanntmachungen/106_2026.pdf",
+      "pdf_url": "https://www.steinburg.de/fileadmin/download/buerger-service/bekanntmachungen-stellenangebote/amtliche-bekanntmachungen/106_2026.pdf"
+    },
+    {
       "date": "2026-11-05",
       "kreis_ars": "01056",
       "kreis_name": "Pinneberg",
@@ -282,6 +802,16 @@
       "pdf_url": ""
     },
     {
+      "date": "2026-11-12",
+      "kreis_ars": "03457",
+      "kreis_name": "Leer",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "Geflügelpest: Wichtige Hinweise für Geflügelhalter",
+      "source_url": "https://www.landkreis-leer.de/Aktuelles/Presse-Medien/Meldungen/Gefl%C3%BCgelpest-Wichtige-Hinweise-f%C3%BCr-Gefl%C3%BCgelhalter.php?object=tx,3399.5.1&ModID=7&FID=3399.31644.1&NavID=3399.12&kat=3399.170&call=suche&startkat=3399.170",
+      "pdf_url": ""
+    },
+    {
       "date": "2026-11-13",
       "kreis_ars": "13075",
       "kreis_name": "Vorpommern-Greifswald",
@@ -292,6 +822,26 @@
       "pdf_url": "https://www.kreis-vg.de/media/custom/3079_11524_1.PDF?1794563913"
     },
     {
+      "date": "2026-11-18",
+      "kreis_ars": "03454",
+      "kreis_name": "Emsland",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "18.11.2026 Landkreis Emsland ruft zur Einhaltung der Biosicherheit auf Geflügelpest: Erhöhte Einschleppungsgefahr - Auch bei privaten Haltungen Meldung lesen",
+      "source_url": "https://emsland.de/de/aktuelles/meldungen/pressemitteilungen/Praevention-Gefluegelpest.php",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-11-18",
+      "kreis_ars": "15003",
+      "kreis_name": "Magdeburg",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "Landeshauptstadt Magdeburg informiert zum aktuellen Vogelgrippegeschehen",
+      "source_url": "https://www.magdeburg.de/B%C3%BCrger-Stadt/Aktuelles-Presse/Pressemeldungen/index.php?NavID=698.1153.1&object=tx,698.56246.1&La=&&oNavID=698.1153.1",
+      "pdf_url": "/media/custom/37_6477_1.PDF?1797946434"
+    },
+    {
       "date": "2026-11-20",
       "kreis_ars": "03352",
       "kreis_name": "Cuxhaven",
@@ -300,6 +850,26 @@
       "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 02/2026 CUX zur Festlegung einer überwachungszone sowie weiterer Seuchenbekämpfungsmaßnahmen zum Schutz gegen die Aviäre Influenza (Geflügelpest) »",
       "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-02-2026-CUX-zur-Festlegung-einer-%C3%9Cberwachungszone-sowie-weiterer-Seuchenbek%C3%A4mpfungsma%C3%9Fnahmen-zum-Schutz-gegen-die-Avi%C3%A4re-Influenza-Gefl%C3%BCgelpest-.php?object=tx,2736.6&ModID=7&FID=3189.8031.1&NavID=3189.71",
       "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479"
+    },
+    {
+      "date": "2026-11-20",
+      "kreis_ars": "01061",
+      "kreis_name": "Steinburg",
+      "av_number": "17/2026",
+      "effect": "unchanged",
+      "title": "Nr. 117/2026 vom 20.11.2026",
+      "source_url": "https://www.steinburg.de/fileadmin/user_upload/117_2026.pdf",
+      "pdf_url": "https://www.steinburg.de/fileadmin/user_upload/117_2026.pdf"
+    },
+    {
+      "date": "2026-11-20",
+      "kreis_ars": "01061",
+      "kreis_name": "Steinburg",
+      "av_number": "16/2026",
+      "effect": "unclear",
+      "title": "Nr. 116/2026 vom 20.11.2026",
+      "source_url": "https://www.steinburg.de/fileadmin/download/buerger-service/bekanntmachungen-stellenangebote/amtliche-bekanntmachungen/116_2026.pdf",
+      "pdf_url": "https://www.steinburg.de/fileadmin/download/buerger-service/bekanntmachungen-stellenangebote/amtliche-bekanntmachungen/116_2026.pdf"
     },
     {
       "date": "2026-11-25",
@@ -332,6 +902,96 @@
       "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479"
     },
     {
+      "date": "2026-11-30",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest - Ausbruch in einem Putenbetrieb in der Gemeinde Bösel vom FLI bestätigt",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1894&page=5",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-11-30",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "15/2026",
+      "effect": "unclear",
+      "title": "Amtsblatt Nr.119/2026 vom 30.11.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1895&page=5",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27dsnjpmrxwg8lnmvxh37zpg26tsnrqgqyd14js/amtsblatt_119_2026-11-30.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "kreis_ars": "01061",
+      "kreis_name": "Steinburg",
+      "av_number": "20/2026",
+      "effect": "unchanged",
+      "title": "Nr. 120/2026 vom 02.12.2026",
+      "source_url": "https://www.steinburg.de/fileadmin/download/buerger-service/bekanntmachungen-stellenangebote/amtliche-bekanntmachungen/120_2026.pdf",
+      "pdf_url": "https://www.steinburg.de/fileadmin/download/buerger-service/bekanntmachungen-stellenangebote/amtliche-bekanntmachungen/120_2026.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Geflügelpest-Ausbruch in einem Putenbetrieb in der Gemeinde Bösel vom FLI bestätigt",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1901&page=4",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-03",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "17/2026",
+      "effect": "active",
+      "title": "Amtsblatt Nr. 121/2026 vom 03.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1900&page=4",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27t1mbpmrxwg8lnmvxh37zpg26tsnrtg16t1mjt/amtsblatt_121_2026-12-03.pdf"
+    },
+    {
+      "date": "2026-12-03",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "16/2026",
+      "effect": "active",
+      "title": "Amtsblatt Nr. 120/2026 vom 03.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1899&page=4",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27ds4jpmrxwg8lnmvxh37zpg26tsnrtg16dsmjw/amtsblatt_120_2026-12-03.pdf"
+    },
+    {
+      "date": "2026-12-04",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest-Ausbrüche in zwei Putenbetrieben in der Gemeinde Bösel vom FLI bestätigt",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1904&page=4",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-04",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "18/2026",
+      "effect": "unclear",
+      "title": "Amtsblatt Nr. 122/2026 vom 04.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1902&page=4",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27t1mrpmrxwg8lnmvxh37zpg26tsnrAg1ztknjz/amtsblatt_122_2026-12-04.pdf"
+    },
+    {
+      "date": "2026-12-05",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "20/2026",
+      "effect": "unclear",
+      "title": "Amtsblatt Nr. 123/2026 vom 05.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1910&page=4",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tcmbpmrxwg8lnmvxh37zpg26tsnrygmydq4jv/amtsblatt_123_2026-12-05.pdf"
+    },
+    {
       "date": "2026-12-07",
       "kreis_ars": "03454",
       "kreis_name": "Emsland",
@@ -349,6 +1009,16 @@
       "effect": "unclear",
       "title": "Geflügelpest Karte Stand: 07.12.2026",
       "source_url": "https://thueringenviewer.thueringen.de/thviewer3/index.html?MAPS=%7b%22center%22:%5b602017.1028945443,5695280.988759012%5d,%22mode%22:%222D%22,%22zoom%22:5%7d&MENU=%7b%22main%22:%7b%22currentComponent%22:%22root%22%7d,%22secondary%22:%7b%22currentComponent%22:%22root%22%7d%7d&LAYERS=%5b%7b%22id%22:%2210001005%22,%22visibility%22:true%7d,%7b%22id%22:%2210317002%22,%22visibility%22:true%7d,%7b%22id%22:%2210105002%22,%22visibility%22:true%7d%5d&MAPS=%7b%22center%22:%5b595270.2278945453,5695360.36375902%5d,%22mode%22:%222D%22,%22zoom%22:5%7d&MENU=%7b%22main%22:%7b%22currentComponent%22:%22root%22%7d,%22secondary%22:%7b%22currentComponent%22:%22root%22%7d%7d&LAYERS=%5b%7b%22id%22:%2210001005%22,%22visibility%22:true%7d,%7b%22id%22:%2210317002%22,%22visibility%22:true%7d,%7b%22id%22:%2210105002%22,%22visibility%22:true%7d%5d",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-07",
+      "kreis_ars": "16061",
+      "kreis_name": "Eichsfeld",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest: Teile des Landkreises Eichsfeld von Überwachungszone betroffen – Aufstallungspflicht für Geflügel angeordnet",
+      "source_url": "https://www.kreis-eic.de/aktuelles/aktuelle-meldungen/aktuelle-meldungen-details/am-26-158",
       "pdf_url": ""
     },
     {
@@ -392,6 +1062,26 @@
       "pdf_url": ""
     },
     {
+      "date": "2026-12-09",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Weiterer Geflügelpest-Ausbruch in einem Putenbetrieb in der Gemeinde Garrel vom FLI bestätigt",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1909&page=3",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-09",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "22/2026",
+      "effect": "active",
+      "title": "Amtsblatt Nr. 125/2026 vom 09.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1903&page=3",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27t1mzpmrxwg8lnmvxh37zpg26tsnryg35tsmbt/amtsblatt_125_2026-12-09.pdf"
+    },
+    {
       "date": "2026-12-11",
       "kreis_ars": "01058",
       "kreis_name": "Rendsburg-Eckernförde",
@@ -400,6 +1090,106 @@
       "title": "Aufstallungspflicht für Haltungen mit über 49 Tieren im Kreis Rendsburg-Eckernförde",
       "source_url": "https://www.kreis-rendsburg-eckernfoerde.de/fileadmin/download/Politik_und_Verwaltung/Oeffentliche_Bekanntmachungen/Amtliche_Bekanntmachungen/2026/Dezember/Allgemeinverfuegung_AI_12_26.pdf",
       "pdf_url": "https://www.kreis-rendsburg-eckernfoerde.de/fileadmin/download/Politik_und_Verwaltung/Oeffentliche_Bekanntmachungen/Amtliche_Bekanntmachungen/2026/Dezember/Allgemeinverfuegung_AI_12_26.pdf"
+    },
+    {
+      "date": "2026-12-11",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "24/2026",
+      "effect": "active",
+      "title": "Amtsblatt Nr. 126/2026 vom 11.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1912&page=3",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tcmrpmrxwg8lnmvxh37zpg26tsnrzh16t1mrr/amtsblatt_126_2026-12-11.pdf"
+    },
+    {
+      "date": "2026-12-12",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest-Ausbruch in zwei Betrieben in den Gemeinden Bösel und Garrel vom FLI bestätigt",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1915&page=3",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-12",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest-Ausbruch in einem Putenbetrieb in der Gemeinde Garrel vom FLI bestätigt",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1913&page=3",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-12",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "25/2026",
+      "effect": "unclear",
+      "title": "Amtsblatt Nr. 127/2026 vom 12.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1914&page=3",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tcnbpmrxwg8lnmvxh37zpg26tsnzqh25tgnbr/amtsblatt_127_2026-12-12.pdf"
+    },
+    {
+      "date": "2026-12-13",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest-Ausbruch in einem Entenbetrieb in der Gemeinde Garrel vom FLI bestätigt",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1918&page=2",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-13",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest-Ausbrüche in zwei weiteren Betrieben in Garrel vom FLI bestätigt",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1917&page=3",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-13",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "27/2026",
+      "effect": "unclear",
+      "title": "Amtsblatt Nr. 128/2026 vom 13.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1916&page=3",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tcnrpmrxwg8lnmvxh37zpg26tsnzrg7ydsnrA/amtsblatt_128_2026-12-13.pdf"
+    },
+    {
+      "date": "2026-12-14",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "30/2026",
+      "effect": "unclear",
+      "title": "Amtsblatt Nr. 129/2026 vom 14.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1919&page=2",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tc4jpmrxwg8lnmvxh37zpg26tsnzsgA6dknzv/amtsblatt_129_2026-12-14.pdf"
+    },
+    {
+      "date": "2026-12-16",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest-Ausbruch in einem Putenbetrieb in der Gemeinde Garrel vom FLI bestätigt",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1923&page=2",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-16",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "31/2026",
+      "effect": "unclear",
+      "title": "Amtsblatt Nr. 131/2026 vom 16.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1924&page=2",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27t2nbpmrxwg8lnmvxh37zpg26tsnzAgm6t4mbr/amtsblatt_131_2026-12-16.pdf"
     },
     {
       "date": "2026-12-17",
@@ -450,6 +1240,36 @@
       "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 05/2026 CUX zur Aufhebung angeordneter Maßnahmen für die Schutzzone sowie die überleitung der Schutzzone in die überwachungszone zum Schutz gegen die Aviäre Influenza (Geflügelpest) »",
       "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-05-2026-CUX-zur-Aufhebung-angeordneter-Ma%C3%9Fnahmen-f%C3%BCr-die-Schutzzone-sowie-die-%C3%9Cberleitung-der-Schutzzone-in-die-%C3%9Cberwachungszone-zum-Schutz-gegen-die-Avi%C3%A4re-Influenza-Gefl%C3%BCgelpest-.php?object=tx,2736.6&ModID=7&FID=3189.8093.1&NavID=3189.71",
       "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479"
+    },
+    {
+      "date": "2026-12-18",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Aufstallpflicht für Geflügel im Landkreis Cloppenburg",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1928",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-18",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Aufstallpflicht für Geflügel im Landkreis Cloppenburg",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1928&page=1",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-18",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "33/2026",
+      "effect": "active",
+      "title": "Amtsblatt Nr. 133/2026 vom 18.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1927&page=2",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27t2nzpmrxwg8lnmvxh37zpg26tsnzvh2zt4mbv/amtsblatt_133_2026-12-18.pdf"
     },
     {
       "date": "2026-12-20",
@@ -542,6 +1362,16 @@
       "pdf_url": ""
     },
     {
+      "date": "2026-12-21",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "34/2026",
+      "effect": "partial",
+      "title": "Amtsblatt Nr. 134/2026 vom 21.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1929&page=1",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27t24jpmrxwg8lnmvxh37zpg26tsnzygyydsnbz/amtsblatt_134_2026-12-21.pdf"
+    },
+    {
       "date": "2026-12-22",
       "kreis_ars": "14625",
       "kreis_name": "Bautzen",
@@ -612,6 +1442,16 @@
       "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tgnjpmrxwg8lnmvxh37zpg26ts4brg37t4nzr/amtsblatt_137_2026-12-24.pdf"
     },
     {
+      "date": "2026-12-24",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "35/2026",
+      "effect": "partial",
+      "title": "Amtsblatt Nr. 137/2026 vom 24.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1935&page=1",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tgnjpmrxwg8lnmvxh37zpg26ts4brg37t4nzr/amtsblatt_137_2026-12-24.pdf"
+    },
+    {
       "date": "2026-12-25",
       "kreis_ars": "03453",
       "kreis_name": "Cloppenburg",
@@ -619,6 +1459,16 @@
       "effect": "partial",
       "title": "Amtsblatt Nr. 138/2026 vom 25.12.2026",
       "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1936",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tgnrpmrxwg8lnmvxh37zpg26ts4bsg3zt1njA/amtsblatt_138_2026-12-25.pdf"
+    },
+    {
+      "date": "2026-12-25",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "36/2026",
+      "effect": "partial",
+      "title": "Amtsblatt Nr. 138/2026 vom 25.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1936&page=1",
       "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tgnrpmrxwg8lnmvxh37zpg26ts4bsg3zt1njA/amtsblatt_138_2026-12-25.pdf"
     },
     {
@@ -630,6 +1480,26 @@
       "title": "Amtsblatt Nr. 139/2026 vom 26.12.2026",
       "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1937",
       "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tgnzpmrxwg8lnmvxh37zpg26ts4btg1zdmnbz/2026-12-26-37-26-amtsblatt.pdf"
+    },
+    {
+      "date": "2026-12-26",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "37/2026",
+      "effect": "partial",
+      "title": "Amtsblatt Nr. 139/2026 vom 26.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1937&page=1",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tgnzpmrxwg8lnmvxh37zpg26ts4btg1zdmnbz/2026-12-26-37-26-amtsblatt.pdf"
+    },
+    {
+      "date": "2026-12-27",
+      "kreis_ars": "03352",
+      "kreis_name": "Cuxhaven",
+      "av_number": "07/2026",
+      "effect": "unclear",
+      "title": "Tierseuchenbehördliche Allgemeinverfügung Nr. 07/2026 CUX zur Aufhebung der Tierseuchenbehördlichen Allgemeinverfügung Nr. 03/2026 CUX und Nr. 05/2026 CUX zum Schutz gegen die Aviäre Influenza (Geflügelpest) »",
+      "source_url": "https://www.landkreis-cuxhaven.de/Themenbereiche/Lebensmittel-Tiere/AKTUELL-Gefl%C3%BCgelpest-Avi%C3%A4re-Influenza-/Tierseuchenbeh%C3%B6rdliche-Allgemeinverf%C3%BCgung-Nr-07-2026-CUX-zur-Aufhebung-der-Tierseuchenbeh%C3%B6rdlichen-Allgemeinverf%C3%BCgung-Nr-03-2026-CUX-und-Nr-05-2026-CUX-zum-Schutz-gegen-die-Avi%C3%A4re-Influenza-Gefl%C3%BCgelpest-.php?object=tx,2736.6&ModID=7&FID=3189.8106.1&NavID=3189.71",
+      "pdf_url": "/media/custom/3189_5901_1.PDF?1733145479"
     }
   ]
 }
