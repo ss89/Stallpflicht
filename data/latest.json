@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T05:52:01.333+01:00",
-  "last_run_status": "ok",
+  "generated_at": "2026-12-31T05:57:59.720+01:00",
+  "last_run_status": "error",
   "kreise": {
     "10041": {
       "name": "Regionalverband Saarbrücken",
@@ -1171,7 +1171,11 @@
     "09772": {
       "name": "Augsburg",
       "bundesland": "by",
-      "state": "unknown"
+      "state": "active",
+      "state_since": "2026-12-30",
+      "effective_from": "2026-12-30",
+      "scope_note": "Schutzzone (Radius mind. 3 km) und Überwachungszone (Radius mind. 10 km) um einen Legehennenbetrieb in Bobingen, Landratsamt Landkreis Augsburg; Aufstallungspflicht bzw. Separation von Wildvögeln für alle Geflügelhaltenden in beiden Zonen, Tauben ausgenommen; Haltung auch in geeigneter, überdachter Schutzvorrichtung möglich; zusätzlich Hygiene- und Biosicherheitspflichten (tägliche Bestandskontrolle, Meldepflicht, Zutrittsbeschränkung, Reinigung/Desinfektion).",
+      "source_url": "https://www.landkreis-augsburg.de/news/detail/detail/News/hochpathogene-gefluegelpest-in-einem-gefluegelbetrieb-im-landkreis-augsburg-nachgewiesen/"
     },
     "09773": {
       "name": "Dillingen a.d.Donau",

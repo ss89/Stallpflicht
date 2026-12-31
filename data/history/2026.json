@@ -992,6 +992,16 @@
       "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tcmbpmrxwg8lnmvxh37zpg26tsnrygmydq4jv/amtsblatt_123_2026-12-05.pdf"
     },
     {
+      "date": "2026-12-06",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Geflügelpest-Ausbruch in einem Putenbetrieb in der Gemeinde Garrel vom FLI bestätigt",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1905&page=4",
+      "pdf_url": ""
+    },
+    {
       "date": "2026-12-07",
       "kreis_ars": "03454",
       "kreis_name": "Emsland",
@@ -1492,6 +1502,16 @@
       "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27tgnzpmrxwg8lnmvxh37zpg26ts4btg1zdmnbz/2026-12-26-37-26-amtsblatt.pdf"
     },
     {
+      "date": "2026-12-26",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Amtsblatt Nr. 139/2026 vom 26.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1941",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27t3mjpmrxwg8lnmvxh37zpg26ts4bwgqydkmbA/2026-12-26-37-26-amtsblatt.pdf"
+    },
+    {
       "date": "2026-12-27",
       "kreis_ars": "03352",
       "kreis_name": "Cuxhaven",
@@ -1540,6 +1560,46 @@
       "title": "Allgemeinverfügung zur Aufhebung der eingerichteten Schutzzone in Zusammenhang mit der Geflügelpest sowie zum Übergang in die Überwachungszone",
       "source_url": "https://www.kyffhaeuser.de/wp-content/uploads/allgemeinverfuegung-aufhebung-schutz-und-ueberwachungszone-002.pdf",
       "pdf_url": "https://www.kyffhaeuser.de/wp-content/uploads/allgemeinverfuegung-aufhebung-schutz-und-ueberwachungszone-002.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "38/2026",
+      "effect": "partial",
+      "title": "Amtsblatt Nr. 141/2026 vom 30.12.2026",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1940",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27t3mbpmrxwg8lnmvxh37zpg26ts4bwgm7tknzt/amtsblatt_141_2026-12-30.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "kreis_ars": "01051",
+      "kreis_name": "Dithmarschen",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Bekanntmachung 146/2026: Aufhebung Allgemeinverfügungen Nr. 82/2026 & 91/2026",
+      "source_url": "https://www.dithmarschen.de/fileadmin/download/aktuelles/bekanntmachungen/2026/2026-146_aufhebung_av_nr._82_2026_und_91_2026.docx.pdf",
+      "pdf_url": "https://www.dithmarschen.de/fileadmin/download/aktuelles/bekanntmachungen/2026/2026-146_aufhebung_av_nr._82_2026_und_91_2026.docx.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "kreis_ars": "09772",
+      "kreis_name": "Augsburg",
+      "av_number": "",
+      "effect": "active",
+      "title": "Hochpathogene Geflügelpest in einem Geflügelbetrieb im Landkreis Augsburg nachgewiesen",
+      "source_url": "https://www.landkreis-augsburg.de/news/detail/detail/News/hochpathogene-gefluegelpest-in-einem-gefluegelbetrieb-im-landkreis-augsburg-nachgewiesen/",
+      "pdf_url": ""
+    },
+    {
+      "date": "2026-12-30",
+      "kreis_ars": "01058",
+      "kreis_name": "Rendsburg-Eckernförde",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Geflügelpestausbrüche – Neufestlegung der Restriktionszonen ab 01.01.2027",
+      "source_url": "https://www.kreis-rendsburg-eckernfoerde.de/fileadmin/download/Politik_und_Verwaltung/Oeffentliche_Bekanntmachungen/Amtliche_Bekanntmachungen/2026/Dezember/Algemeinverfuegung_Gefluegelpest_Fockbek_07.12.26.pdf",
+      "pdf_url": "https://www.kreis-rendsburg-eckernfoerde.de/fileadmin/download/Politik_und_Verwaltung/Oeffentliche_Bekanntmachungen/Amtliche_Bekanntmachungen/2026/Dezember/Algemeinverfuegung_Gefluegelpest_Fockbek_07.12.26.pdf"
     }
   ]
 }
