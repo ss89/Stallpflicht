@@ -1,0 +1,25 @@
+{
+  "jahr": 2016,
+  "events": [
+    {
+      "date": "2016-11-25",
+      "kreis_ars": "02000",
+      "kreis_name": "Hamburg",
+      "av_number": "",
+      "effect": "unclear",
+      "title": "Merkblatt Schutzmaßnahmen gegen die Geflügelpest in Kleinhaltungen, Stand 25.11.2016",
+      "source_url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00000891/Merkblatt-AI_2016-11-25.pdf",
+      "pdf_url": ""
+    },
+    {
+      "date": "2016-12-08",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "",
+      "effect": "unchanged",
+      "title": "Info Nutzgeflügel schützen",
+      "source_url": "https://www.lkclp.de/uploads/client/pms/files/gp_nutzgefluegel_schuetzen-1.pdf",
+      "pdf_url": "https://www.lkclp.de/uploads/client/pms/files/gp_nutzgefluegel_schuetzen-1.pdf?ft=001c79b32a57d5d32c2ef855b4bb7cab28e50d9370a01327613c14c97e79fc88&expires=1798041600&signature=1f697ff769f592a18a4cb65bcda9c81800a237e371c0cb3eeee92d204efec266"
+    }
+  ]
+}

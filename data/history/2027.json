@@ -1,0 +1,25 @@
+{
+  "jahr": 2027,
+  "events": [
+    {
+      "date": "2027-01-01",
+      "kreis_ars": "03453",
+      "kreis_name": "Cloppenburg",
+      "av_number": "1/2027",
+      "effect": "partial",
+      "title": "Amtsblatt Nr. 1/2027 vom 01.01.2027",
+      "source_url": "https://www.lkclp.de/aktuelles-zentral?article=1942",
+      "pdf_url": "/lib/files/4b5w26djmmxwc7tAnfrwyzjpg27t3mrpmrxwg8lnmvxh37zpg26ts4byg2yt44jr/amtsblatt_1_2027-01-01-2.pdf"
+    },
+    {
+      "date": "2027-01-04",
+      "kreis_ars": "05770",
+      "kreis_name": "Minden-Lübbecke",
+      "av_number": "3/2026",
+      "effect": "active",
+      "title": "Aktuelles zu Geflügelpestausbruch",
+      "source_url": "https://www.minden-luebbecke.de/unsere-aemter/veterinaer-und-lebensmittelueberwachungsamt/gefluegelpestausbruch-in-stemwede/",
+      "pdf_url": ""
+    }
+  ]
+}
